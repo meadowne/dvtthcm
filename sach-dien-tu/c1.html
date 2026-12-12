@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Thừa Kế Một Chí Lớn · Đến với tư tưởng Hồ Chí Minh</title>
+    <script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem("hcm_c2")).th || "light" } catch (e) { }</script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Lora:ital@0;1&family=Be+Vietnam+Pro:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="c1" data-i="2">
+    <div id="rd">
+        <div id="bar"><button id="bh" data-tip="Trang chủ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 10.5 12 3l9 7.5" />
+                    <path d="M5 9.5V20h5v-6h4v6h5V9.5" />
+                </svg></button><button id="bt" data-tip="Mục lục · Dấu trang · Ghi chú"><svg viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 6h16M4 12h10M4 18h16" />
+                </svg></button>
+            <div class="ttl"><b>Đến với tư tưởng Hồ Chí Minh</b><small>Trần Bạch Đằng</small></div><span
+                class="fx"><button id="bm" data-tip="Nhạc nền"><svg viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 18V5l12-2v13" />
+                        <circle cx="6" cy="18" r="3" />
+                        <circle cx="18" cy="16" r="3" />
+                    </svg></button><button id="bs" data-tip="Tìm kiếm"><svg viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="m20 20-3.5-3.5" />
+                    </svg></button><button id="bk" data-tip="Đánh dấu tiến độ đọc"><svg viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 3h12v18l-6-4-6 4z" />
+                    </svg></button><button id="bg" data-tip="Tùy chỉnh giao diện"><svg viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 7h9M17 7h3M4 17h3M11 17h9" />
+                        <circle cx="15" cy="7" r="2" />
+                        <circle cx="9" cy="17" r="2" />
+                    </svg></button><button id="bf" data-tip="Toàn màn hình"><svg viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                    </svg></button></span>
+        </div>
+        <div id="sb" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+            </svg><input id="sq" placeholder="Tìm trong chương…" autocomplete="off"><span id="sn"></span><button id="sa"
+                title="Kết quả trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 15 6-6 6 6" />
+                </svg></button><button id="sz" title="Kết quả sau"><svg viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6" />
+                </svg></button><button id="sx" title="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 6l12 12M18 6 6 18" />
+                </svg></button></div>
+        <div id="ps" hidden>
+            <h5>Chủ đề màu sắc</h5>
+            <div class="sws"><button class="sw0" data-th="light" data-tip="Sáng"></button><button class="sw1"
+                    data-th="sepia" data-tip="Sepia"></button><button class="sw2" data-th="dark"
+                    data-tip="Tối"></button></div>
+            <h5>Cỡ chữ</h5>
+            <div class="stp"><button data-k="fs" data-d="-1">−</button><span id="vf"></span><button data-k="fs"
+                    data-d="1">+</button></div>
+            <h5>Dãn dòng</h5>
+            <div class="stp"><button data-k="lh" data-d="-1">−</button><span id="vl"></span><button data-k="lh"
+                    data-d="1">+</button></div>
+            <h5>Font chữ</h5><select id="ff">
+                <option value="'Times New Roman',serif">Times New Roman (Mặc định)</option>
+                <option value="'Noto Serif',Georgia,serif">Noto Serif</option>
+                <option value="'Lora',Georgia,serif">Lora</option>
+                <option value="'Be Vietnam Pro',sans-serif">Be Vietnam Pro</option>
+            </select>
+            <h5>Màu chữ</h5><input type="color" id="tcol">
+            <h5>Dàn trang</h5>
+            <div class="seg"><button data-lay="1" title="Sách lật (2 trang)"><svg viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 6h6M4 12h6M4 18h6M14 6h6M14 12h6M14 18h6" />
+                    </svg></button><button data-lay="0" title="Thanh trượt (cuộn)"><svg viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 6h16M4 12h16M4 18h16" />
+                    </svg></button></div>
+            <h5>Tự động cuộn: <span id="aus">Tắt</span></h5><button class="wide" id="aub">▶ Bật tự động</button>
+            <h5>Tốc độ cuộn</h5><input type="range" id="sp2" min="1" max="10">
+        </div>
+        <div id="ms" hidden>
+            <div class="mh">Nhạc nền</div><button data-m="0"><i class="eq"><s></s><s></s><s></s></i><span><b>Trầm
+                        lắng</b><small>Âm trầm, êm dịu</small></span></button><button data-m="1"><i
+                    class="eq"><s></s><s></s><s></s></i><span><b>Thanh bình</b><small>Nốt nhẹ, thư
+                        thái</small></span></button><button data-m="2"><i
+                    class="eq"><s></s><s></s><s></s></i><span><b>Trang trọng</b><small>Hợp âm dày, uy
+                        nghi</small></span></button>
+            <div class="mv">♪<input type="range" id="mvol" min="1" max="10"></div><button data-m="-1">■ Tắt
+                nhạc</button>
+        </div>
+        <div id="ls" hidden>
+            <div class="lh"><b>Danh sách</b><button id="lx" title="Đóng"><svg viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 6l12 12M18 6 6 18" />
+                    </svg></button></div>
+            <div class="tabs"><button data-t="toc" class="on">Mục lục</button><button data-t="bm">Dấu
+                    trang</button><button data-t="nt">Ghi chú</button></div>
+            <div id="lbd"></div>
+        </div>
+        <div id="bw">
+            <article id="book">
+                <header class="ct">
+                    <div class="kick">Chương 1</div>
+                    <h1>THỪA KẾ MỘT CHÍ LỚN</h1><i class="gl"></i>
+                    <div class="ap"><button class="pl" aria-label="Phát / tạm dừng"><svg class="pp" viewBox="0 0 24 24"
+                                width="22" height="22" fill="currentColor">
+                                <path d="M8 5v14l11-7z" />
+                            </svg><svg class="ps" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                                <path d="M7 5h4v14H7zM13 5h4v14h-4z" />
+                            </svg></button>
+                        <div class="tr"><input type="range" class="sk" min="0" max="1000" value="0" aria-label="Tua">
+                            <div class="tm"><span class="cu">0:00</span><span class="du">0:00</span></div>
+                        </div><button class="sd" aria-label="Tốc độ">1×</button><audio preload="metadata"
+                            src="assets/audio/c1.mp3"></audio>
+                    </div>
+                    <div class="alab">♫ Nghe tóm tắt chương</div>
+                </header>
+                <div id="txt">
+                    <blockquote>Muốn sống phải làm cách mạng. Làm việc nhỏ nếu không ra sức thì chắc không thành công
+                        huống chi làm việc lớn, như việc giải phóng gông cùm nô lệ cho đồng bào, cho nhân loại, nếu
+                        không hết sức thì làm sao được?”... “Việc gì khó mấy, quyết tâm làm thì chắc được. Ít người làm
+                        không nổi, nhiều người đồng tâm hiệp lực mà làm thì phải nổi. Đòi này làm chưa xong, đời sau nôi
+                        theo làm thì phải xong”... “Phải có quyết tâm, hy sinh bền gan, đoàn kết nhau lại. Muôn được như
+                        vậy trước hết mỗi người phải hiểu rõ vì sao phải làm cách mạng, không làm không được, ai ai cũng
+                        phải làm và phải làm ngay, không nên chờ người khác”...</blockquote>
+                    <blockquote>“Cuộc kháng chiến chống Mỹ có thể còn kéo dài. Đồng bào ta có thể phải hy sinh nhiều
+                        của, nhiều người. Dù sao, chúng ta phải quyết tâm đánh giặc Mỹ đến thắng lợi hoàn toàn.
+                    </blockquote>
+                    <blockquote>Còn non, còn nước, còn người,</blockquote>
+                    <blockquote>Thắng giặc Mỹ, ta sẽ xây dựng hơn mười ngày nay!</blockquote>
+                    <blockquote>Dù khó khăn gian khổ đến mấy, nhân dân ta nhất định sẽ hoàn toàn thắng lợi. Đế quốc Mỹ
+                        nhất định cút khỏi nước ta. Tổ quốc ta nhất định sẽ thống nhất. Đồng bào Nam Bắc nhất định sẽ
+                        sum họp một nhà”...</blockquote>
+                    <p class="dc">Đoạn trên được trích từ tác phẩm vĩ đại của Bác viết năm 1927, tác phẩm “Đường Kách
+                        mệnh”. Trong quá trình cuộc đấu tranh của nhân dân Việt Nam chuyển mình vào một khúc ngoặt mới
+                        và chuẩn bị cho bộ tham mưu ra đời, những suy nghĩ của Bác có giá trị như ngọn đèn pha xé đêm
+                        dày.</p>
+                    <p>Những dòng tiếp theo được trích từ bản Di chúc – tác phẩm còn mãi với thời gian, để lại cho nhiều
+                        thế hệ nối tiếp những lời căn dặn sâu sắc của Người.</p>
+                    <p>Giữa khoảng cách của hai thời gian lịch sử ấy - bốn mươi hai năm - đất nước mênh mông của chúng
+                        ta đi từ những ôm ấp đến hồi trống trận vang lừng, chinh phục tự do “ngay trên lưng ngựa”, sáng
+                        tạo thời kỳ hưng thịnh chưa từng có, đảo lộn trật tự gốc rễ cuộc sống của mỗi làng mạc, mỗi con
+                        người.</p>
+                    <p>Tư tưởng cúa Bác phong phú đến nỗi nó trải rộng trên toàn bộ đất nước này, từ năm 1911 - lúc Bác
+                        giã từ quê hương đi tim chân lý đến ngày 3/9/1969 - khi trái tim lớn của dân tộc Việt Nam ngừng
+                        đập. Tư hrởng Bác cũng không phải chỉ trải rộng chừng ấy. <em>“Các vua Hùng có công dựng nước,
+                            bác cháu ta phải cùng nhau giữ nước”.</em> Đúng ra, Bác dựng nước rối mới giữ nước. Câu nói
+                        của Người đã gán cho Người và cuộc cách mạng hiện nay với quốc hiệu Văn Lang, cội nguồn của dân
+                        tộc ta. Trong Hồ Chí Minh có phần tinh anh của Hai Bà Trưng, Ngô Quyền, Lê Hoàn, Lý Thường Kiệt,
+                        Trần Hưng Đạo, Nguyền Trãi, Nguyễn Huệ... Tư tường của Bác cùng không phải chỉ trải rộng chừng
+                        ấy. “Nhật ký trong tù” tràn đầy hào khí dân tộc nhưng “Nhà thơ cùng biết xung phong” thì bàng
+                        bạc một cái gì rộng hơn biên giới mà người ta có thể lắng nghe được trong nó cả điệp khúc của
+                        bài Quốc tế ca. Khác với Phan Bội Châu và những người yêu nước đồng thời, ước vọng của Bác không
+                        dừng lại ở một nước Việt Nam độc lập. Thời đại mới đề cho độc lập dân tộc một nội dung sâu sắc
+                        hơn. Bác hoài bão một xã hội công bằng - nơi những người bị áp bức nặng nề nhất được tự do và
+                        hạnh phúc trong một thế giới mà bóc lột trở thành bất hợp pháp. Bao giờ Người cũng cột chặt độc
+                        lập với tự do, hai mệnh đề của một nghĩa vụ. Đó là những gì mà Người đem hết tâm huyết, nghị lực
+                        và trí tuệ phấn đấu, trên nửa thế kỷ liên tục.</p>
+                    <p>Người vĩnh biệt chúng ta giữa lúc một phần quan trong những hoài bão thiết tha ấy đã dần thành
+                        hiện thực. Tuy nhiên, ý định <em>“sẽ đi khắp hai miền Nam Bắc để chúc mừng đồng bào, cán bộ và
+                            chiến sĩ anh hùng, thăm hỏi các cụ phụ lão, các cháu thanh niên và nhi đồng yêu quý của
+                            chúng ta”</em> (Di chúc) mãi mãi còn là ý định.</p>
+                    <blockquote>“Hơn sáu mươi năm qua, từ buổi niên thiếu cho đến phút cuối cùng, HỒ CHỦ TỊCH đã cống
+                        hiến trọn đời mình cho sự nghiệp cách mạng của nhân dân ta và nhân dân thế giới. Người đã trải
+                        qua một cuộc đời oanh liệt, đẩy gian khổ hy sinh, vô cùng cao thượng và phong phú, vô cùng trong
+                        sáng và đẹp đẽ... HỒ CHỦ TỊCH là người sáng lập, lãnh đạo và rèn luyện Đảng ta, lá người xây
+                        dựng nền Cộng hòa Dân chủ Việt Nam và Mật trận Dân tộc thống nhất, là người Cha thân yêu của các
+                        học lượng vũ trang nhân dân Việt Nam... Dân tộc ta, nhân dân ta, non sông đất nước ta đã sinh ra
+                        HỒ CHỦ TỊCH, người anh hùng dàn tộc vĩ đại, và chính Người đa làm rạng rỡ dân tộc ta, nhân dân
+                        ta và non sông đất nước ta... Người là tượng trưng cho tinh hoa cùa dân tộc Việt Nam, cho ý chí
+                        kiên cường, bất khuất của dân tộc Việt Nam suốt bốn ngàn năm lịch sử. “Không có gì quý hơn độc
+                        lập, tự do". “Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không
+                        chịu làm nô lệ"! Đó là lời kêu gọi cứu nước khẩn thiết hiện nay của Tổ quốc, là lời hịch của ông
+                        cha ta vang vọng từ ngàn xưa, là nghĩa vụ thiêng liêng của chúng ta đối với muôn đời con
+                        cháu...” (Điếu văn của Ban Chấp hành Trung ương Đảng do đồng chí Lê Duẩn đọc tại lễ truy điệu Hồ
+                        Chủ tịch).</blockquote>
+                    <figure><img src="assets/img/c1/image1.jpeg" alt="" data-z>
+                        <figcaption>Tổng bí thư Lê Duẩn đọc điếu văn tại lễ truy điệu Chủ tịch Hồ Chí Minh ngày
+                            9/9/1969.</figcaption>
+                    </figure>
+                    <p>Ngày hôm nay, ngày sinh của Người, mà trên một ý nghĩa nào đó cũng là ngày sinh của chúng ta, của
+                        đất nước chủng ta, chúng ta xúc động nhớ lại lời Người: <em>Tôi chỉ có một ham muốn, ham muôn
+                            tột bậc là làm sao cho nước ta được hoàn toàn độc lập, dân ta được hoàn toàn tự do, đồng bào
+                            ta ai cũng có cơm ăn áo mặc, ai cũng được học hành.</em> Với ham muốn tột bậc đó, Người giã
+                        từ chúng ta.</p>
+                    <p>Chúng ta, chúng ta cũng chỉ có một ham muốn, ham muốn tột bậc như Người.</p>
+                    <figure><video controls preload="metadata"
+                            src="assets/video/c1.mp4"></video><button class="zb"
+                            data-zv="assets/video/c1/le-truy-dieu-chu-tich-ho-chi-minh.mp4">⤢</button>
+                        <figcaption>Người dân đau buồn trong lễ truy điệu của Hồ Chủ tịch</figcaption>
+                    </figure>
+                    <p>Cái quán triệt trong tư tưởng và hành động của Bác là cách mạng. Cách mạng là phép thần đã biến
+                        đổi đất nước ta từ nô lệ thành độc lập, từ tăm tối vươn tới ánh nắng của tự tin và quật khởi.
+                        Ách đô hộ trăm năm của giặc Pháp đã chấm dứt, tất nhiên không phải bằng xin xỏ. Dưới ngọn cờ của
+                        Hồ Chủ tịch, chúng ta làm cách mạng, đánh đuổi hơn nửa triệu giặc Mỹ ra khỏi bờ cõi. <em>“Nước
+                            ta sẽ có vinh dự lớn là một nươcs nhỏ mà đã anh dũng đánh thắng hai đế quốc lớn - là Pháp và
+                            Mỹ...”</em> (Di chúc). Vinh dự đó không phải “sẽ có” mà đã có rồi. Nhưng, bản Di chúc vần là
+                        lời tiên trì chính xác bời vi những gì xảy ra sau hiệp định Paris về Việt Nam không cho phép
+                        chúng ta thoái lui, thậm chí dẫm chân tại chỗ. <em>“Dù sao, chúng ta cũng phải quyết tâm đánh
+                            giặc Mỹ đến thắng lợi hoàn toàn...”</em> (Di chúc) luôn luôn là chân lý, là nhiệm vụ, và hơn
+                        thế nữa, là nhiệm vụ khẩn thiết hàng đầu của dân tộc ta.</p>
+                    <p>Nhiệm vụ ấy, tuy là của chung cả nước, nhưng rõ ràng nó đặc biệt nhắc nhở những người Việt Nam ở
+                        phía Nam vĩ tuyến mười bảy.</p>
+                    <p>Chúng ta chưa giành được trọn vẹn độc lập, tự do trong cả nước, chủ yếu là vì chúng ta chưa giành
+                        được trọn vẹn độc lập, tự do tại miền Nam. Sự thống nhất đất nước cũng như sự xây dựng cuộc sống
+                        mới trên toàn bộ lãnh thổ chúng ta - như Bác Hồ không chỉ hằng mong ước mà con chỉ cho chúng ta
+                        hành động và đi đến thắng lợi - phải đặt trên cơ sở giải phóng miền Nam. Đó là điều hết sức đơn
+                        giản, hết sức hiển nhiên.</p>
+                    <p>So với trước đây, chúng ta đang nắm trong tay nhiều thứ, mỗi ngày trôi qua, chúng ta lại tiến
+                        thêm một bước. Nhưng, chúng ta đều hiểu với nhau rằng cuộc đấu tranh con rất phức tạp, rất gian
+                        khổ và lâu dài.</p>
+                    <p>Không có sự nghiệp nào mang tính chất dân tộc, quần chúng và thời đại to lớn, cao quý nào mà
+                        không phức tạp, gian khổ và lâu dài. Đồng thời, chúng ta cũng khẳng định rằng cách mạng trong
+                        điều kiện của chúng ta vẫn bao trùm.</p>
+                    <p>Sự hố hỏi, phấn chấn và kết quả cuối cùng nằm không quá tầm tay của chúng ta.</p>
+                    <p>Kẻ thù có bao giờ chịu ngồi yên nhìn chúng ta ung dung đi đến đích? Như Hít-le, trong khí thế
+                        cùng lực tận, thu hình dưới boong-ke mà vẫn gào thét cho một sự phản công - dù là phản công bằng
+                        nước bọt - ngay trước lúc hắn ta chấm dứt cuộc đời. Quân đội Mỹ đã phải cút khỏi Việt Nam, thắng
+                        lợi ấy thật kinh thiên động địa, nhưng ờ miền Nam, kẻ thù của cách mạng chưa phải đã đến bước
+                        cùng lực tận. Thòng qua bọn tay sai và những nỗ lực duy trì bọn tay sai, đế quốc Mỹ vẫn có mật
+                        thám trên đất nước ta. Đánh bại chiến tranh xâm lược của đế quốc Mỹ là một chặng đường thử thách
+                        ác liệt, tuy nhiên đó chưa phải là trận cuối cùng. Hình thái đấu tranh có thể như thế này, có
+                        thể như thế khác, nhưng cốt tủy của cuộc đấu tranh thì còn nguyên vẹn. Moi suy nghĩ và hành động
+                        của chúng ta, bất kể là ai, đều tập chung vào chỗ làm thế nào xóa cho kỳ hết thế lực đế quốc Mỹ
+                        trên quê hương và lật đổ bọn tôi tớ của chúng dù đầu đội lốt gì đi chăng nữa. Lúc nào, điều đó
+                        cũng phải là ham muốn nóng bỏng của chúng ta. Mỹ ngụy là kẻ thù nguy hiểm. Chúng làm tất cả mọi
+                        cái để hòng lung lay quyết tâm cách mạng của chúng ta, hòng làm cho chúng ta chập chờn - hoặc
+                        tạm thời chập chờn - trong phương hướng căn bản của mình. Do đó, sự mệt mỏi, dù có ý thức hay
+                        không có ý thức, dưới các dạng: giảm hay sa sút nhiệt tình phấn đấu, mơ hồ ta địch, muốn nghỉ
+                        ngơi, an phận, trông ngóng tình hình mà không tự mình đóng góp để tình hình chuyển động theo
+                        chiều thuận, hạ thấp lý tưởng, bàng quan trước những tội ác của kẻ thù, kể lể về những cống hiến
+                        để đi đến kết luận là Cống hiến như thể đã quá mức v.v..., nói cách khác không còn cái “ham muốn
+                        tột bậc” như Bác, tất cả cũng là một thử đồng lõa với Mỹ ngụy, một thứ kẻ thù nguy hiểm. Chắc
+                        chắn rằng cả dân tộc chúng ta không biết mệt mỏi. Quá khứ khích lệ, hiện tại cổ vũ, tương lai
+                        lôi cuốn làm cho nhân dân chúng ta hy sinh như thế này hay hy sinh nhiều hơn nữa vẫn chẳng sờn
+                        lòng. Cuộc sống sờ sờ trước mắt thúc đẩy cho sự vot lên, không có con đường nào khác. Người ta
+                        không thể ngủ khi mà đại bác của kẻ thù vẫn trút từng tràng vào ngày trường hoc như vụ thảm sát
+                        Cai Lậy, người ta không thể ngủ khi mà một chén cơm gạo hẩm để cầm hơi vẫn chập chờn như một ảo
+                        ảnh, người ta không thể ngủ khi mà những điều sơ đẳng trong quan hệ giữa người và người - sự
+                        công bằng tối thiểu: tính người - vần con bị lật ngược. Đúng như Bác dạy <em>“phải có quyết tâm,
+                            hy sinh bền gan..., mỗi người phải hiểu rõ vì sao phải làm cách mạng, không làm không
+                            được...”</em>. Danh từ “cách mạng” ở đây có phạm vi của nó. Điều lớn nhất là tại miền Nam
+                        chúng ta chưa giành được chính quyền, nói cho rõ hơn, chưa giành được chính quyền hoàn toàn.
+                        Chúng ta đang trên đường đi đến giành chính quyền hoàn toàn, mục tiêu của cách mạng. Mọi tổ
+                        chức, mọi lề lối đều phải phục tùng tuyệt đối thực tế này. Chúng ta sẵn sàng len lỏi giữa đêm
+                        dài, sẵn sàng chắt chiu từng đồng xu cắc bạc, sẵn sàng đào từng hố chông, sẵn sàng kiên trì giác
+                        ngộ từng người một, sẵn sàng vào tù ra trại, sẵn sàng ưỡn ngực trước mũi súng của kẻ thù, sẵn
+                        sàng nhịn đói nhịn khát, nói tóm lại, sẵn sàng nâng cái chung của dân tộc lên đến chỗ cao nhất
+                        và thu hẹp cái riêng tư đến mức nhỏ nhất và thấp nhất. Đó là cách mạng. Luân lý Hồ Chí Minh đánh
+                        tạt vào mặt sự thụt lùi với tất cả nghiêm khắc và khinh bỉ bởi vì sự thụt lùi chẳng những không
+                        cách mạng mà con là phản cách mạng.</p>
+                    <p>Những điều chúng ta mong muốn và nhất định sẽ tạo lập được lớn hơn rất nhiều so với những gì
+                        chúng ta đang có. Vì vậy, nếu bằng lòng với hiện tại thì cũng đồng nghĩa với việc từ chối một sự
+                        nghiệp rộng lớn.</p>
+                    <p>Trong cuộc sống và chiến đấu, trong hào quang của nền luân lý Hồ Chí Minh, mặt tích cực vẫn tràn
+                        ngập, chủ nghĩa anh hùng cách mạng vẫn như mũi tên vút thẳng. Luân lý Hồ Chí Minh và bản thân
+                        kinh nghiệm cuộc sống chỉ thị cho chúng ta đứng về phía tích cực, nâng niu nó, vun bồi cho nó,
+                        làm cho nó có sức trấn áp.</p>
+                    <p>Kẻ thù rất sợ ý chí của chúng ta. Ý chí tạo ra cơ nghiệp. Tương lai rực rỡ chỉ nở tử trong một ý
+                        chí chiến đấu kiên định nhất.</p>
+                    <p>Cách mạng là việc <em>“không làm không được”</em> và là việc <em>“ai ai cũng phải làm”.</em> Nó
+                        đòi hỏi một sự tự giác rất cao. ở đâu, cách mạng cũng thực hiện trên cơ sở tự giác của quần
+                        chúng cả, nhưng điều đó đặc biệt có ý nghĩa và cần được nhấn mạnh ở miền Nam, nơi mà quần chúng
+                        bị kẻ thù kìm kẹp hết sức hà khắc dã man về tổ chức và cả về tư tường, có bộ phận bị kìm kẹp
+                        thật lâu dài, nơi mà đế quốc Mỹ đã tung vào cuộc chiến tranh xâm lược có quy mô chưa từng có,
+                        chúng hy vọng tính chất hủy diệt của nó sẽ ám ảnh dân tộc ta trong nhiều năm.</p>
+                    <p><em>“Đời này làm chưa xong, đời sau nối theo làm thì phải xong”. </em>Kể từ Đảng ta ra đời đến
+                        nay, đúng bốn mươi năm. Đã có nhiều thế hệ dự vào việc nước. Trong thời gian ấy, nền Cộng hòa
+                        Dân chủ kiểu mới ra đời, đế quốc Pháp bị đánh bại hoàn toàn, đế quổc Mỹ bị đánh bại nghiêm
+                        trọng, Chính phủ Cách mạng lâm thời Cộng hoa miền Nam Việt Nam - thể hiện thành quả cách mạng
+                        của nhân dân miền Nam chính thức được thành lập. Bạn bè kề cận chúng ta là Miên và Lào đang
+                        chinh phục quyền dàn tộc và dân chủ với tốc độ càng về sau càng nhảy vọt.</p>
+                    <figure><img src="assets/img/c1/image2.jpeg" alt="" data-z>
+                        <figcaption>Thế hệ sau tiếp tục kế thừa và phát huy sự nghiệp cách mạng mà các thế hệ đi trước
+                            đã xây dựng.</figcaption>
+                    </figure>
+                    <p>Cuộc đấu tranh của nhân dân miền Nam Việt Nam, như trên đã nói, còn phức tạp, gian khổ và lâu
+                        dài, nhưng những cái ấy đòi hỏi ở chúng ta những cố gắng và biện pháp vượt qua chớ tuyệt nhiên
+                        không làm cho chúng ta chùn bước. Trái lại nữa, chúng càng thôi thúc chúng ta tiến lên.</p>
+                    <p><em>“Bác cháu ta phải cùng nhau giữ nước”.</em> Bác để lại cho chúng ta một dải non sông tươi
+                        trẻ. So với Người, công việc của chúng ta đơn giản hơn rất nhiều. Thời kỳ khốc liệt nhất đã được
+                        Người và các bậc đi trước gánh vác. Thật là sai lầm nếu chúng ta cho rằng thế hệ chúng ta -
+                        những người đang sống - phải thực hiện những cái quá sức của mình.</p>
+                    <p>Bác còn để lại cho chúng ta một cái khác, quý báu vô ngần. Đó là tinh thần cách mạng của Người.
+                    </p>
+                    <p>Thừa kế sự nghiệp và hoài bão của Bác, chúng ta phải có một chí lớn tương xứng. Chỉ với chí lớn,
+                        những kẻ tiếp bước mới hiểu những cái gì thực sự chứa đựng trong các danh từ Tổ quốc, Nhân dân,
+                        Dân tộc, hiểu hai tiếng Việt Nam, hiểu thời đại của chúng ta và sau cùng, mới hiểu được mấy chữ
+                        có tầm khái quát cao rộng: <b>TƯ TƯỞNG HỒ CHÍ MINH</b>.</p>
+                </div>
+                <section class="quiz">
+                    <h2>Câu hỏi tương tác</h2>
+                    <div class="qz" data-a="[1]">
+                        <p><b>Câu 1.</b> Vì sao tư tưởng Hồ Chí Minh được xem là tài sản lớn của dân tộc Việt Nam?
+                            <small>(Chọn 1 đáp án)</small></p><label><input type="radio" name="q0" value="0"> A. Vì chỉ
+                            kế thừa truyền thống yêu nước của dân tộc Việt Nam.</label><label><input type="radio"
+                                name="q0" value="1"> B. Vì kết tinh truyền thống dân tộc và tinh hoa tri thức nhân
+                            loại.</label><label><input type="radio" name="q0" value="2"> C. Vì tập trung chủ yếu vào các
+                            vấn đề chính trị trong nước.</label><label><input type="radio" name="q0" value="3"> D. Vì
+                            được thể hiện qua những văn bản lý luận phức tạp.</label>
+                    </div>
+                    <div class="qz" data-a="[0, 1, 3]">
+                        <p><b>Câu 2.</b> Theo nội dung chương, những cách nào giúp chúng ta hiểu đúng và đầy đủ tư tưởng
+                            Hồ Chí Minh? <small>(Chọn nhiều đáp án)</small></p><label><input type="checkbox" name="q1"
+                                value="0"> A. Nghiên cứu các trước tác, lời dạy của Người.</label><label><input
+                                type="checkbox" name="q1" value="1"> B. Tìm hiểu những câu chuyện và hành động thường
+                            ngày của Người.</label><label><input type="checkbox" name="q1" value="2"> C. Chỉ ghi nhớ
+                            những câu nói nổi tiếng để vận dụng.</label><label><input type="checkbox" name="q1"
+                                value="3"> D. Quan sát cách Người ứng xử và giải quyết các vấn đề thực tế.</label>
+                    </div>
+                    <div class="qz" data-a="[0]">
+                        <p><b>Câu 3.</b> Tư tưởng Hồ Chí Minh được thể hiện qua những hành động bình dị trong cuộc sống,
+                            vì vậy học tập tư tưởng của Người cần gắn với quá trình rèn luyện và hành động thực tế của
+                            mỗi cá nhân. <small>(Đúng / Sai)</small></p><label><input type="radio" name="q2" value="0">
+                            Đúng</label><label><input type="radio" name="q2" value="1"> Sai</label>
+                    </div>
+                    <div class="qz lock"><b>Câu 4.</b> Câu ghép thông điệp — sẽ được bổ sung.</div>
+                    <div class="qa"><button class="chk" disabled>Xem kết quả</button><button class="rst">Làm
+                            lại</button></div>
+                    <div class="res"></div>
+                </section>
+            </article>
+        </div>
+        <button class="nv l" id="pv">‹</button><button class="nv r" id="nx">›</button>
+        <div id="bot"><button class="m" id="pv2">‹</button>
+            <div class="pr"><i id="pb"></i></div><span id="pt"></span><button class="m" id="nx2">›</button>
+        </div><button id="up" hidden>↑</button>
+    </div>
+    <div id="tb" hidden><button class="c h0" data-c="0"></button><button class="c h1" data-c="1"></button><button
+            class="c h2" data-c="2"></button><button class="c h3" data-c="3"></button><button class="dl" data-d="1">✕
+            Xóa</button><button class="nn">✎ Ghi chú</button><button class="lk">Tra nghĩa</button></div>
+    <div id="dict" hidden></div>
+    <div id="nb" hidden>
+        <p class="nq" id="nq"></p><textarea id="nta" rows="3" placeholder="Nhập ghi chú…"></textarea>
+        <div class="nr"><button class="pri sm" id="nsv">Lưu</button><button id="ndl">Xóa</button><button
+                id="ncl">Đóng</button></div>
+    </div>
+    <div id="lb" hidden></div>
+    <div id="ts" hidden></div>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
