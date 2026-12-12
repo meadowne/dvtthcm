@@ -1,0 +1,34 @@
+{
+  "redirects": [
+    {
+      "source": "/6-thang-cuc-xuat-ban-in-va-phat-hanh-xu-ly-25-xuat-ban-pham-vi-pham.html",
+      "destination": "/cuc-xuat-ban-in-va-phat-hanh-xu-ly-25-xuat-ban-pham-vi-pham-trong-6.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-tao-nen-mot-cuon-sach-trong-ky-nguyen-so.html",
+      "destination": "/chuyen-doi-so-tap-chi-khoa-hoc-dot-pha-tu-nang-luc-doi-ngu-bien-tap.html",
+      "permanent": true
+    },
+    {
+      "source": "/chuyen-doi-so-va-nhan-luc-so-trong-nganh-xuat-ban.html",
+      "destination": "/chuyen-doi-so-va-nhan-luc-so-trong-nganh-xuat-ban-phat-hanh-co-hoi.html",
+      "permanent": true
+    },
+    {
+      "source": "/he-sinh-thai-xuat-ban-so-la-gi-nhin-tu-su-thay-doi-cua-nganh-xuat-ban.html",
+      "destination": "/thoi-dai-cong-nghe-so-va-co-hoi-mo-rong-de-tai-cho-nganh-xuat-ban.html",
+      "permanent": true
+    },
+    {
+      "source": "/phat-trien-xuat-ban-dien-tu-can-tu-duy-lai-mo-hinh-kinh-doanh.html",
+      "destination": "/thuong-mai-dien-tu-nha-xuat-ban-hien-trang-va-giai-phap.html",
+      "permanent": true
+    }
+  ],
+  "functions": {
+    "api/chat.js": {
+      "maxDuration": 30
+    }
+  }
+}
