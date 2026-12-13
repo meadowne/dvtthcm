@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="vi" data-theme="light"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tư Tưởng Hồ Chí Minh: Quy Tụ Mọi Lực Lượng Để Dựng Nước Và Giữ Nước · Đến với tư tưởng Hồ Chí Minh</title>
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("hcm_c2")).th||"light"}catch(e){}</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Lora:ital@0;1&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body data-page="c13" data-i="14">
+<div id="rd">
+<div id="bar"><button id="bh" data-tip="Trang chủ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></button><button id="bt" data-tip="Mục lục · Dấu trang · Ghi chú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h16"/></svg></button>
+<div class="ttl"><b>Đến với tư tưởng Hồ Chí Minh</b><small>Trần Bạch Đằng</small></div><span class="fx"><button id="bm" data-tip="Nhạc nền"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></button><button id="bs" data-tip="Tìm kiếm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button id="bk" data-tip="Đánh dấu tiến độ đọc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button id="bg" data-tip="Tùy chỉnh giao diện"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button><button id="bf" data-tip="Toàn màn hình"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></span></div>
+
+<div id="sb" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="sq" placeholder="Tìm trong chương…" autocomplete="off"><span id="sn"></span><button id="sa" title="Kết quả trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></button><button id="sz" title="Kết quả sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><button id="sx" title="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+
+<div id="ps" hidden>
+<h5>Chủ đề màu sắc</h5>
+<div class="sws"><button class="sw0" data-th="light" data-tip="Sáng"></button><button class="sw1" data-th="sepia" data-tip="Sepia"></button><button class="sw2" data-th="dark" data-tip="Tối"></button></div>
+<h5>Cỡ chữ</h5>
+<div class="stp"><button data-k="fs" data-d="-1">−</button><span id="vf"></span><button data-k="fs" data-d="1">+</button></div>
+<h5>Dãn dòng</h5>
+<div class="stp"><button data-k="lh" data-d="-1">−</button><span id="vl"></span><button data-k="lh" data-d="1">+</button></div>
+<h5>Font chữ</h5><select id="ff"><option value="'Times New Roman',serif">Times New Roman (Mặc định)</option><option value="'Noto Serif',Georgia,serif">Noto Serif</option><option value="'Lora',Georgia,serif">Lora</option><option value="'Be Vietnam Pro',sans-serif">Be Vietnam Pro</option></select>
+<h5>Màu chữ</h5><input type="color" id="tcol">
+
+<h5>Dàn trang</h5>
+<div class="seg"><button data-lay="1" title="Sách lật (2 trang)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h6M4 12h6M4 18h6M14 6h6M14 12h6M14 18h6"/></svg></button><button data-lay="0" title="Thanh trượt (cuộn)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+
+<h5>Tự động cuộn: <span id="aus">Tắt</span></h5><button class="wide" id="aub">▶ Bật tự động</button>
+<h5>Tốc độ cuộn</h5><input type="range" id="sp2" min="1" max="10"></div>
+
+<div id="ms" hidden>
+<div class="mh">Nhạc nền</div><button data-m="0"><i class="eq"><s></s><s></s><s></s></i><span><b>Trầm lắng</b><small>Âm trầm, êm dịu</small></span></button><button data-m="1"><i class="eq"><s></s><s></s><s></s></i><span><b>Thanh bình</b><small>Nốt nhẹ, thư thái</small></span></button><button data-m="2"><i class="eq"><s></s><s></s><s></s></i><span><b>Trang trọng</b><small>Hợp âm dày, uy nghi</small></span></button>
+<div class="mv">♪<input type="range" id="mvol" min="1" max="10"></div><button data-m="-1">■ Tắt nhạc</button></div>
+
+<div id="ls" hidden>
+<div class="lh"><b>Danh sách</b><button id="lx" title="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<div class="tabs"><button data-t="toc" class="on">Mục lục</button><button data-t="bm">Dấu trang</button><button data-t="nt">Ghi chú</button></div>
+<div id="lbd"></div></div>
+
+<div id="bw">
+<article id="book">
+<header class="ct">
+<div class="kick">Chương 13</div><h1>TƯ TƯỞNG HỒ CHÍ MINH: QUY TỤ MỌI LỰC LƯỢNG ĐỂ DỰNG NƯỚC VÀ GIỮ NƯỚC</h1><i class="gl"></i>
+<div class="ap"><button class="pl" aria-label="Phát / tạm dừng"><svg class="pp" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><svg class="ps" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+
+<div class="tr"><input type="range" class="sk" min="0" max="1000" value="0" aria-label="Tua">
+
+<div class="tm"><span class="cu">0:00</span><span class="du">0:00</span></div></div><button class="sd" aria-label="Tốc độ">1×</button><audio preload="metadata" src="assets/audio/c13.mp3"></audio></div>
+
+<div class="alab">♫ Nghe tóm tắt chương</div></header>
+<div id="txt">
+<p class="dc">Nếu nghe ai ca tụng cái vĩ đại của Bác thì được Bác trả lời: một mình tôi thì làm được cái gi? Thiên tài của Bác chính là biết tập hợp lực lượng, biết quy tụ mọi sức mạnh có thể quy tụ được để dựng nước và giữ nước.</p>
+<p>Trong lịch sử dân tộc, cũng có thời kỳ chia rẽ nội bộ như “Thập nhị sứ quân”, Trịnh - Nguyễn phân tranh, “Nam Kỳ quốc” v.v... nhưng quy luật chung của sự phát triển vẫn là sự đồng tâm nhất trí, sự quy tụ lực lượng với hình tượng “bó đũa”, “Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao”. Nguyên lý đó dựa trên thực tế xã hội Việt Nam: sự phân hóa và đấu tranh giai cấp trong nội bộ xã hội bị chi phối và phụ thuộc vào mâu thuẫn lớn hơn: giữa dân tộc Việt Nam và giai cấp thống trị ngoại bang - mâu thuẫn đối kháng cao nhất.</p>
+<p>Vốn mang truyền thống đại đoàn kết dân tộc, người thanh niên yêu nước Nguyễn Tất Thành trên lộ trình tìm đường cứu nước, nắm được học thuyết Mác - Lênin, phân tích rõ thực trạng xã hội Việt Nam, giải quyết chính xác mối quan hệ giữa giai cấp và dân tộc trong cách mạng Việt Nam.</p>
+<p>Nếu trước kia Mác cho rằng giai cấp vô sản trước hết phải trở thành dân tộc, rằng đấu tranh để giải phóng nhân loại là tiền đề để giải phóng giai cấp vô sản thì Bác Hồ coi giải phóng dân tộc là tiền đề để giải phóng giai cấp bị áp bức bóc lột trong xã hội Việt Nam. Nếu dân tộc không được giải phóng khỏi ách áp bức bóc lột của giai cấp tư bản đế quốc thì muôn đời cũng không giải phóng được nhân dân lao động.</p>
+<figure><img data-base="assets/img/c13/anh1" alt="" data-z><figcaption>Bác Hồ ngồi ở bàn làm việc</figcaption></figure>
+<p>Sự sáng tạo của tư tưởng Hồ Chí Minh được thể hiện trên hai mặt. Một mặt phải tìm mọi khả năng quy tụ nhân dân thuộc mọi tầng lớp xã hội có lòng yêu nước thương nòi vào một mặt trận rộng lớn, chống quan điểm biệt phái, quan điểm giai cấp cực đoan có hại cho cuộc đấu tranh giải phóng dân tộc. Mặt khác, phải tìm bước giải quyết mâu thuẫn giai cấp trong nội bộ xã hội Việt Nam, chủ yếu là giữa lòng dân với địa chủ, bằng những biện pháp thích hợp (hiến điền, giảm tô, tức, tạm cấp ruộng đất v.v...) để tăng cường sức dân nhưng không phá vỡ mặt trận đoàn kết dân tộc. Sự quy tụ lực lượng rộng rãi đó đã tạo nên sức mạnh quyết định thắng lợi của sự nghiệp đấu tranh giải phóng dân tộc. Và cũng nhờ đó làm thất bại chính sách chia để trị của kẻ thù trong bất cứ giai đoạn nào.</p>
+<p>Sau khi giành được độc lập, thống nhất Tổ quốc chuyển sang xây dựng xã hội mới, phải chăng chúng ta đã coi nhẹ sự quy tụ lực lượng toàn dân tộc theo mục tiêu “ Dân giàu, nước mạnh” và quá lo sợ, đề cao việc xóa bỏ ngay mâu thuẫn giai cấp trái quy luật lịch sử - tự nhiên, đốt cháy những giai đoạn quá độ cần thiết và lâu dài. Bị ám ảnh bởi những mô hình cải tạo xã hội chủ nghĩa, công nghiệp hóa và quản lý kinh tế, quản lý xã hội của Liên Xô, chúng ta đã bỏ mất thời cơ lớn để tập hợp lực lượng, phát triển mạnh sản xuất và nâng cao đời sống nhân dân, dẫn đến khủng hoảng kinh tế - xã hội.</p>
+<p>Từ khi tiến hành đổi mới, chuyển sang kinh tế thị trường với sự phát triển của nhiều thành phần kinh tế, quan trọng nhất là sự giải phóng lực lượng sản xuất trong nông nghiệp quan hệ đến hàng chục triệu lao động cùng với sự khai thác khả năng tiềm tàng của các tầng lớp xã hội khác, bộ mặt kinh tế - xã hội của đất nước đã có nhiều thay đổi lớn.</p>
+<p>Tuy nhiên, cũng phải từng bước giải quyết những mâu thuẫn giai cấp, đảm bảo lợi ích của nhân dân lao động nhưng không làm tổn hại đến sự quy tụ lực lượng rộng rãi. Chính sách của Đảng và luật pháp của Nhà nước phải đồng thời giải quyết tốt nhất cả hai mặt đó. Vừa qua, về mặt kinh tế, chúng ta chậm ban bố các luật đầu tư trong nước, luật chống độc quyền, luật lao động v.v... có liên quan đến việc quy tụ lực lượng và giải quyết mâu thuẫn giai cấp.</p>
+<figure><img data-base="assets/img/c13/anh2" alt="" data-z><figcaption>Bác Hồ cùng với cán bộ và nhân dân</figcaption></figure>
+<p>Tư tưởng Hồ Chí Minh cũng đã chỉ rõ nguyên lý phải biết kết hợp chặt chẽ sự quy tụ lực lượng trong nước với lực lượng tiến bộ trên thế giới để đấu tranh và xây dựng Tổ quốc. Ngay từ buổi ban đầu cách mạng cho đến lúc hoàn thành giải phóng dân tộc, tư tưởng Hồ Chí Minh luôn nhất quán đề cao ngọn cờ chính nghĩa của dân tộc Việt Nam để tranh thủ rộng rãi sự đồng tình và giúp đỡ của cả nhân loại tiến bộ. Không chỉ riêng các nước xã hội chủ nghĩa mà cả các nước dân tộc chủ nghĩa, các chính phủ tiến bộ, các tầng lớp xã hội, nhân sĩ, một số nhân vật trong giới cầm quyền không tán thành chiến tranh xâm lược v.v... đã đồng tình, ủng hộ và giúp đỡ nhân dân Việt Nam.</p>
+<p>Bước vào thời kỳ xây dựng đất nước, chúng ta đã đánh mất một phần sự ủng hộ quốc tế đó, mà đáng ra phải được tăng cường hơn trước. Cũng giống như tình trạng quy tụ lực lượng trong nước, chúng ta đã muốn làm trong sạch ngay các quan hệ kinh tế đối ngoại, quá lo sợ về sự xâm nhập của chủ nghĩa thực dân mới trong khi đã nắm vững chính quyền cả nước.</p>
+<p>Từ một nước chậm phát triển, chúng ta bị cô lập với thế giới tư bản đang nắm khoa học kỹ thuật, công nghệ tiên tiến nhất cùng với vốn đầu tư và thị trường rộng lớn. Điều kiện quốc tế của sự phát triển đất nước bị hạn hẹp và chịu chung số phận khủng hoảng cùng với các nước xã hội chủ nghĩa trước những cú sốc của thế giới và nội địa.</p>
+<p>Chuyển sang thời kỳ đổi mới, nhất là từ sau khi Liên Xô và các nước xã hội chủ nghĩa Đông Âu tan rã, chúng ta đã điều chỉnh lại quan hệ đối ngoại, “làm bạn với tất cả các nước trên thế giới”, nhất là các nước trong khu vực.</p>
+<p>Muốn quy tụ lực lượng trong điều kiện quốc tế ngày nay, phải tìm được những mục tiêu chung với các đối tác, tạm gác những nét khác biệt, thậm chí cần phải bắt tay với những kẻ thù cũ đã biết tôn trọng lợi ích đôi bên. Cửa phải mở rộng nhưng phải thường xuyên quét sạch rác rưởi, vi trùng, đảm bảo môi trường trong sạch. Yếu tố quyết định thắng lợi của sự quy tụ lực lượng trên thế giới vẫn là sự lớn mạnh, trưởng thành của bản thân nhân dân ta.</p>
+<p>Những thành tựu đạt được trong mấy năm qua là kết quả tổng hợp của sự quy tụ lực lượng trong nước và trên thế giới. Tư tưởng Hồ Chí Minh sẽ tiếp tục soi sáng cho chúng ta trong một thời kỳ phát triển mới: công nghiệp hóa, hiện đại hóa đất nước theo lời dặn của Bác:</p>
+<div class="verse">
+<p class="vs"><em>Dân ta nên nhớ chữ đồng</em></p>
+<p class="vs"><em>Đồng tình, đồng sức, đồng lòng, đồng minh.</em></p>
+</div>
+<p class="dt"><em>5.1994</em></p></div>
+
+<section class="quiz">
+<h2>Câu hỏi tương tác</h2>
+<div class="qz" data-t="a" data-a="[&quot;Sự quy tụ lực lượng rộng rãi&quot;, &quot;Quy tụ lực lượng rộng rãi&quot;, &quot;Sự quy tụ rộng rãi lực lượng&quot;, &quot;Quy tụ rộng rãi lực lượng&quot;, &quot;Sự quy tụ lực lượng&quot;, &quot;Quy tụ lực lượng&quot;, &quot;Là sự quy tụ lực lượng rộng rãi&quot;]">
+<p><b>Câu 1.</b> Theo tư tưởng Hồ Chí Minh, yếu tố nào tạo nên sức mạnh quyết định thắng lợi của sự nghiệp đấu tranh giải phóng dân tộc? <small>(Trả lời ngắn)</small></p>
+<input type="text" class="sa" name="q0" placeholder="Nhập câu trả lời…" autocomplete="off" maxlength="120" aria-label="Câu trả lời câu 1"><div class="kq" hidden></div></div>
+<div class="qz" data-t="a" data-a="[&quot;Đồng lòng&quot;]">
+<p><b>Câu 2.</b> Hoàn thiện lời thơ được trích dẫn ở cuối bài viết:<br><em>Dân ta nên nhớ chữ đồng<br>Đồng tình, đồng sức, ______, đồng minh.</em><br> <small>(Trả lời ngắn)</small></p>
+<input type="text" class="sa" name="q1" placeholder="Nhập câu trả lời…" autocomplete="off" maxlength="120" aria-label="Câu trả lời câu 2"><div class="kq" hidden></div></div>
+<div class="qz" data-t="m" data-a="[0, 1, 2]">
+<p><b>Câu 3.</b> Theo bài viết, tư tưởng Hồ Chí Minh về quy tụ lực lượng trong nước được thể hiện qua những nội dung nào? <small>(Chọn nhiều đáp án)</small></p><label><input type="checkbox" name="q2" value="0"> A. Tập hợp nhân dân thuộc mọi tầng lớp xã hội có lòng yêu nước, thương nòi.</label><label><input type="checkbox" name="q2" value="1"> B. Xây dựng mặt trận đoàn kết rộng lớn, chống tư tưởng biệt phái và cực đoan.</label><label><input type="checkbox" name="q2" value="2"> C. Giải quyết mâu thuẫn giai cấp bằng những biện pháp thích hợp, không phá vỡ khối đoàn kết dân tộc.</label><label><input type="checkbox" name="q2" value="3"> D. Xóa bỏ ngay lập tức mọi mâu thuẫn giai cấp trong xã hội.</label><label><input type="checkbox" name="q2" value="4"> E. Chỉ tập hợp lực lượng trong một tầng lớp xã hội nhất định.</label></div>
+<div class="qa"><button class="chk" disabled>Xem kết quả</button><button class="rst">Làm lại</button></div>
+<div class="res"></div></section></article></div>
+<button class="nv l" id="pv">‹</button><button class="nv r" id="nx">›</button>
+<div id="bot"><button class="m" id="pv2">‹</button>
+<div class="pr"><i id="pb"></i></div><span id="pt"></span><button class="m" id="nx2">›</button></div><button id="up" hidden>↑</button></div>
+
+<div id="tb" hidden><button class="c h0" data-c="0"></button><button class="c h1" data-c="1"></button><button class="c h2" data-c="2"></button><button class="c h3" data-c="3"></button><button class="dl" data-d="1">✕ Xóa</button><button class="nn">✎ Ghi chú</button><button class="lk">Tra nghĩa</button></div>
+<div id="dict" hidden></div>
+
+<div id="nb" hidden>
+<p class="nq" id="nq"></p><textarea id="nta" rows="3" placeholder="Nhập ghi chú…"></textarea>
+<div class="nr"><button class="pri sm" id="nsv">Lưu</button><button id="ndl">Xóa</button><button id="ncl">Đóng</button></div></div>
+<div id="lb" hidden></div>
+<div id="ts" hidden></div>
+<script src="js/app.js"></script></body></html>

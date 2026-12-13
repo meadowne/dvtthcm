@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="vi" data-theme="light"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tư Tưởng Hồ Chí Minh: Đối Với Kẻ Thù Phải Kiên Quyết... · Đến với tư tưởng Hồ Chí Minh</title>
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("hcm_c2")).th||"light"}catch(e){}</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Lora:ital@0;1&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body data-page="c14" data-i="15">
+<div id="rd">
+<div id="bar"><button id="bh" data-tip="Trang chủ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></button><button id="bt" data-tip="Mục lục · Dấu trang · Ghi chú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h16"/></svg></button>
+<div class="ttl"><b>Đến với tư tưởng Hồ Chí Minh</b><small>Trần Bạch Đằng</small></div><span class="fx"><button id="bm" data-tip="Nhạc nền"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></button><button id="bs" data-tip="Tìm kiếm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button id="bk" data-tip="Đánh dấu tiến độ đọc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button id="bg" data-tip="Tùy chỉnh giao diện"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button><button id="bf" data-tip="Toàn màn hình"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></span></div>
+
+<div id="sb" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="sq" placeholder="Tìm trong chương…" autocomplete="off"><span id="sn"></span><button id="sa" title="Kết quả trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></button><button id="sz" title="Kết quả sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><button id="sx" title="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+
+<div id="ps" hidden>
+<h5>Chủ đề màu sắc</h5>
+<div class="sws"><button class="sw0" data-th="light" data-tip="Sáng"></button><button class="sw1" data-th="sepia" data-tip="Sepia"></button><button class="sw2" data-th="dark" data-tip="Tối"></button></div>
+<h5>Cỡ chữ</h5>
+<div class="stp"><button data-k="fs" data-d="-1">−</button><span id="vf"></span><button data-k="fs" data-d="1">+</button></div>
+<h5>Dãn dòng</h5>
+<div class="stp"><button data-k="lh" data-d="-1">−</button><span id="vl"></span><button data-k="lh" data-d="1">+</button></div>
+<h5>Font chữ</h5><select id="ff"><option value="'Times New Roman',serif">Times New Roman (Mặc định)</option><option value="'Noto Serif',Georgia,serif">Noto Serif</option><option value="'Lora',Georgia,serif">Lora</option><option value="'Be Vietnam Pro',sans-serif">Be Vietnam Pro</option></select>
+<h5>Màu chữ</h5><input type="color" id="tcol">
+
+<h5>Dàn trang</h5>
+<div class="seg"><button data-lay="1" title="Sách lật (2 trang)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h6M4 12h6M4 18h6M14 6h6M14 12h6M14 18h6"/></svg></button><button data-lay="0" title="Thanh trượt (cuộn)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+
+<h5>Tự động cuộn: <span id="aus">Tắt</span></h5><button class="wide" id="aub">▶ Bật tự động</button>
+<h5>Tốc độ cuộn</h5><input type="range" id="sp2" min="1" max="10"></div>
+
+<div id="ms" hidden>
+<div class="mh">Nhạc nền</div><button data-m="0"><i class="eq"><s></s><s></s><s></s></i><span><b>Trầm lắng</b><small>Âm trầm, êm dịu</small></span></button><button data-m="1"><i class="eq"><s></s><s></s><s></s></i><span><b>Thanh bình</b><small>Nốt nhẹ, thư thái</small></span></button><button data-m="2"><i class="eq"><s></s><s></s><s></s></i><span><b>Trang trọng</b><small>Hợp âm dày, uy nghi</small></span></button>
+<div class="mv">♪<input type="range" id="mvol" min="1" max="10"></div><button data-m="-1">■ Tắt nhạc</button></div>
+
+<div id="ls" hidden>
+<div class="lh"><b>Danh sách</b><button id="lx" title="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<div class="tabs"><button data-t="toc" class="on">Mục lục</button><button data-t="bm">Dấu trang</button><button data-t="nt">Ghi chú</button></div>
+<div id="lbd"></div></div>
+
+<div id="bw">
+<article id="book">
+<header class="ct">
+<div class="kick">Chương 14</div><h1>TƯ TƯỞNG HỒ CHÍ MINH: ĐỐI VỚI KẺ THÙ PHẢI KIÊN QUYẾT...</h1><i class="gl"></i>
+<div class="ap"><button class="pl" aria-label="Phát / tạm dừng"><svg class="pp" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><svg class="ps" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+
+<div class="tr"><input type="range" class="sk" min="0" max="1000" value="0" aria-label="Tua">
+
+<div class="tm"><span class="cu">0:00</span><span class="du">0:00</span></div></div><button class="sd" aria-label="Tốc độ">1×</button><audio preload="metadata" src="assets/audio/c14.mp3"></audio></div>
+
+<div class="alab">♫ Nghe tóm tắt chương</div></header>
+<div id="txt">
+<p class="dc">Lịch sử quả rất khắc nghiệt với dân tộc Việt Nam. Sự tồn tại và phát triển của dân tộc và của đất nước đòi hỏi phải lần lượt chiến thắng nhiều kẻ thù hung bạo, xảo quyệt, lớn hơn mình rất nhiều chẳng những về số lượng mà cả chất lượng trang bị.</p>
+<p>Vì vậy, ông cha ta đã có một kho tàng kinh nghiệm đấu tranh với kẻ thù trên nhiều mặt trận, không chỉ đấu sức mà còn phải đấu trí rất căng thẳng mới giành được thắng lợi. Nguyễn Trãi đã từng tổng kết: “Rút lại, lấy nhân nghĩa mà thắng hung tàn, lấy chí nhân thay cường bạo" (Bình Ngô đại cáo).</p>
+<p>Tiếp thu những kinh nghiệm lịch sử, Chủ tịch Hồ Chí Minh đã dùng phương pháp luận khoa học Mác - Lênin để phân tích kỹ chỗ mạnh và yếu giữa ta và địch, mâu thuẫn nội bộ kẻ thù trong từng giai đoạn để có chiến lược, sách lược đấu tranh.</p>
+<p>Cả cuộc đời hoạt động của Bác là đấu tranh chống nhiều kẻ thù xảo quyệt từ Pháp, Nhật, Tưởng đến Mỹ..., do đó Bác để lại cho chúng ta nhiều bài học quý giá trong đối sách với địch.</p>
+<p>Kiên quyết đấu tranh giành mục tiêu nhưng phải khôn khéo chọn hình thức đấu tranh phù hợp, không thể vì căm thù mà mất sáng suốt, mắc mưu địch.</p>
+<figure><img data-base="assets/img/c14/anh1" alt="" data-z></figure>
+<p>Một ví dụ: Năm 1946 khi bọn phản động trong “Việt Quốc”, “Việt Cách” chống phá cách mạng, có người đề nghị phải tiêu diệt ngay bọn đó, Bác ôn tồn giải thích một cách đơn giản. Bác hỏi: nếu có một con chuột vào phòng cắn bàn ghế mới thì nên lấy đá ném lung tung hay tìm cách bắt nó? Rồi Bác kết luận: “Làm chính trị cũng như thế thôi: phải chín chắn, thận trọng, phải cân nhắc những hậu quả có thể xảy ra của từng bước đi. Thật không phải vô cớ mà người ta nói rằng rút dây động rừng”<sup class="fn" tabindex="0" data-note="Đồng chí Hồ Chí Minh, tập 2, trang 143.">1</sup>. Khi có người thắc mắc là để Nguyễn Hải Thần - không sõi tiếng Việt làm Phó Chủ tịch nước và phải nhường 70 ghế trong Quốc hội cho “Việt Quốc”, “Việt Cách", Bác nói: “Phân có bẩn không? Nhưng dùng bón kia tốt, thì có đúng không?”<sup class="fn" tabindex="0" data-note="Sđd, trang 147.">2</sup>.</p>
+<p>Cô lập cao độ kẻ thù bằng cách đề cao chính nghĩa Việt Nam, vạch trần tính chất phi nghĩa của bọn phản động nhất để tranh thủ sự đồng tình của nhân dân và các tầng lớp tiến bộ các nước kể cả những người trong giới cầm quyền, không ủng hộ hoặc phản đối âm mưu địch. Mặt khác, phải biết lợi dụng mâu thuẫn giữa các thế lực cùng có tham vọng đối với Việt Nam để ràng buộc, khống chế, hạn chế những tham vọng đó. Chúng ta đều còn nhớ dùng Pháp đuổi quân Tưởng cùng bọn phản động theo Tưởng theo hiệp ước sơ bộ 6.3.1946, hiệp định Genève 1954 trong tình trạng mâu thuẫn giữa nhiều thế lực và tương quan lực lượng lúc đó, hiệp định Paris 1973 buộc Mỹ cút để ngụy phải nhào theo tư tưởng chỉ đạo của Bác.</p>
+<figure><img data-base="assets/img/c14/anh2" alt="" data-z><figcaption>Phiên họp toàn thể bế mạc Hội nghị các Bộ trưởng Ngoại giao ở Geneve tháng 7/1954</figcaption></figure>
+<p>Phải biết chọn mục tiêu để từng bước làm thất bại từng âm mưu địch trong từng giai đoạn, biết kiên nhẫn trong đấu tranh chống kẻ thù. Bác từng chỉ rõ: “Dân gian nói: trước khi bú sữa mẹ, xin anh hãy nghĩ đến cái khát cháy họng đã... Kiên nhẫn không phải là ngoan ngoãn, dễ bảo, đó là một hình thức đấu tranh”. Muốn tăng cường lực lượng để từ yếu đến mạnh đủ sức giành thắng lợi hoàn toàn thì phải biết thắng từng bước. Đó không phải là thỏa hiệp đầu hàng mà chính là nắm được quy luật của sự phát triển bởi vì không thể theo nguyện vọng chủ quan muốn đạt nhiều mục tiêu cùng một lúc.</p>
+<p>Khi chuyển sang xây dựng xã hội mới, đất nước ta vẫn sống trong bối cảnh có nhiều thế lực thù địch bên ngoài có tham vọng đối với chúng ta. Trước đổi mới, có lẽ do quá say sưa vì đại thắng nên chúng ta chưa vận dụng nhuần nhuyễn tư tưởng Hồ Chí Minh trong đối sách với kẻ thù để tạo hoàn cảnh thuận lợi nhất cho công cuộc xây dựng đất nước. Thường chúng ta thiên về cách nhìn những mặt đối kháng mà thiếu chú ý những mặt cùng có lợi trong điều kiện đã có chính quyền nhân dân lớn mạnh trong cả nước. Khả năng vừa hợp tác, vừa đấu tranh là hiện thực. Phải kiên nhẫn và biết đặt mục tiêu từng bước để giải quyết các mối quan hệ đó. Vừa qua cũng nhờ có đối sách đúng, kiên nhẫn đấu tranh nên cuối cùng Mỹ phải tự bỏ cấm vận. Phải nói đó là kết quả của phương châm “thắng từng bước”. Đối với những thế lực thù địch hiện nay, phải đẩy mạnh hợp tác cùng có lợi đồng thời phải có phương sách hữu hiệu chống âm mưu diễn biến hòa bình để tiếp tục từng bước giành thắng lợi. Nhìn vấn đề một cách phiến diện, cực đoan về phía nào cũng đều bị thiệt hại.</p>
+<p class="dt"><em>5.1994</em></p></div>
+
+<section class="quiz">
+<h2>Câu hỏi tương tác</h2>
+<div class="qz" data-t="r" data-a="[1,2,0,3]">
+<p><b>Câu 1.</b> Theo tư tưởng Hồ Chí Minh, hãy sắp xếp các bước trong phương pháp đấu tranh với kẻ thù theo trình tự hợp lý. <small>(Bấm ▲ ▼ để đổi thứ tự)</small></p>
+<ol class="ord"><li data-i="0"><span>Kiên nhẫn làm thất bại từng âm mưu của kẻ thù.</span><button type="button" class="mu" aria-label="Chuyển lên">▲</button><button type="button" class="md" aria-label="Chuyển xuống">▼</button></li><li data-i="1"><span>Phân tích điểm mạnh, điểm yếu và mâu thuẫn nội bộ của đối phương.</span><button type="button" class="mu" aria-label="Chuyển lên">▲</button><button type="button" class="md" aria-label="Chuyển xuống">▼</button></li><li data-i="2"><span>Lựa chọn mục tiêu và hình thức đấu tranh phù hợp.</span><button type="button" class="mu" aria-label="Chuyển lên">▲</button><button type="button" class="md" aria-label="Chuyển xuống">▼</button></li><li data-i="3"><span>Từng bước tiến tới thắng lợi hoàn toàn.</span><button type="button" class="mu" aria-label="Chuyển lên">▲</button><button type="button" class="md" aria-label="Chuyển xuống">▼</button></li></ol><div class="kq" hidden></div></div>
+<div class="qz" data-t="f" data-a="[1,0,0,1]">
+<p><b>Câu 2.</b> Đọc các nhận định dưới đây và xác định đúng hay sai theo nội dung bài viết. <small>(Chọn Đúng hoặc Sai cho từng ý)</small></p>
+<div class="st"><span>A. Kiên quyết đấu tranh với kẻ thù đồng nghĩa với việc phải sử dụng biện pháp đối đầu trực diện trong mọi tình huống.</span><label><input type="radio" name="q1_0" value="0"> Đúng</label><label><input type="radio" name="q1_0" value="1"> Sai</label></div>
+<div class="st"><span>B. Muốn giành thắng lợi hoàn toàn cần biết lựa chọn mục tiêu và kiên nhẫn thắng từng bước.</span><label><input type="radio" name="q1_1" value="0"> Đúng</label><label><input type="radio" name="q1_1" value="1"> Sai</label></div>
+<div class="st"><span>C. Trong đấu tranh, cần tận dụng những mâu thuẫn giữa các thế lực để hạn chế tham vọng của đối phương.</span><label><input type="radio" name="q1_2" value="0"> Đúng</label><label><input type="radio" name="q1_2" value="1"> Sai</label></div>
+<div class="st"><span>D. Vừa hợp tác, vừa đấu tranh là điều không thể thực hiện đồng thời.</span><label><input type="radio" name="q1_3" value="0"> Đúng</label><label><input type="radio" name="q1_3" value="1"> Sai</label></div></div>
+<div class="qa"><button class="chk" disabled>Xem kết quả</button><button class="rst">Làm lại</button></div>
+<div class="res"></div>
+<div class="qz flip">
+<p><b>Ghi nhớ.</b> Những bài học trong tư tưởng Hồ Chí Minh được vận dụng trong nghệ thuật đấu tranh với kẻ thù <small>(Bấm vào thẻ để lật)</small></p>
+<div class="cards"><button type="button" class="card" aria-pressed="false"><span class="cin"><span class="cf"><b>KIÊN QUYẾT</b><small>Lật thẻ ↻</small></span><span class="cb">Kiên định mục tiêu đấu tranh, không từ bỏ lợi ích và chính nghĩa của dân tộc.</span></span></button><button type="button" class="card" aria-pressed="false"><span class="cin"><span class="cf"><b>KHÔN KHÉO</b><small>Lật thẻ ↻</small></span><span class="cb">Lựa chọn hình thức đấu tranh phù hợp, phân tích điểm mạnh, điểm yếu và mâu thuẫn của đối phương.</span></span></button><button type="button" class="card" aria-pressed="false"><span class="cin"><span class="cf"><b>CÔ LẬP KẺ THÙ</b><small>Lật thẻ ↻</small></span><span class="cb">Đề cao chính nghĩa Việt Nam, tranh thủ sự đồng tình và ủng hộ của các lực lượng tiến bộ.</span></span></button><button type="button" class="card" aria-pressed="false"><span class="cin"><span class="cf"><b>THẮNG TỪNG BƯỚC</b><small>Lật thẻ ↻</small></span><span class="cb">Kiên nhẫn lựa chọn mục tiêu, từng bước làm thất bại âm mưu của đối phương để tiến tới thắng lợi hoàn toàn.</span></span></button></div></div></section></article></div>
+<button class="nv l" id="pv">‹</button><button class="nv r" id="nx">›</button>
+<div id="bot"><button class="m" id="pv2">‹</button>
+<div class="pr"><i id="pb"></i></div><span id="pt"></span><button class="m" id="nx2">›</button></div><button id="up" hidden>↑</button></div>
+
+<div id="tb" hidden><button class="c h0" data-c="0"></button><button class="c h1" data-c="1"></button><button class="c h2" data-c="2"></button><button class="c h3" data-c="3"></button><button class="dl" data-d="1">✕ Xóa</button><button class="nn">✎ Ghi chú</button><button class="lk">Tra nghĩa</button></div>
+<div id="dict" hidden></div>
+
+<div id="nb" hidden>
+<p class="nq" id="nq"></p><textarea id="nta" rows="3" placeholder="Nhập ghi chú…"></textarea>
+<div class="nr"><button class="pri sm" id="nsv">Lưu</button><button id="ndl">Xóa</button><button id="ncl">Đóng</button></div></div>
+<div id="lb" hidden></div>
+<div id="ts" hidden></div>
+<script src="js/app.js"></script></body></html>

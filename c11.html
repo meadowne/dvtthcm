@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="vi" data-theme="light"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cái Khoảng Cách Quái Ác · Đến với tư tưởng Hồ Chí Minh</title>
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("hcm_c2")).th||"light"}catch(e){}</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Lora:ital@0;1&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body data-page="c11" data-i="12">
+<div id="rd">
+<div id="bar"><button id="bh" data-tip="Trang chủ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></button><button id="bt" data-tip="Mục lục · Dấu trang · Ghi chú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h16"/></svg></button>
+<div class="ttl"><b>Đến với tư tưởng Hồ Chí Minh</b><small>Trần Bạch Đằng</small></div><span class="fx"><button id="bm" data-tip="Nhạc nền"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></button><button id="bs" data-tip="Tìm kiếm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button id="bk" data-tip="Đánh dấu tiến độ đọc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button id="bg" data-tip="Tùy chỉnh giao diện"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button><button id="bf" data-tip="Toàn màn hình"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></span></div>
+
+<div id="sb" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="sq" placeholder="Tìm trong chương…" autocomplete="off"><span id="sn"></span><button id="sa" title="Kết quả trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></button><button id="sz" title="Kết quả sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><button id="sx" title="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+
+<div id="ps" hidden>
+<h5>Chủ đề màu sắc</h5>
+<div class="sws"><button class="sw0" data-th="light" data-tip="Sáng"></button><button class="sw1" data-th="sepia" data-tip="Sepia"></button><button class="sw2" data-th="dark" data-tip="Tối"></button></div>
+<h5>Cỡ chữ</h5>
+<div class="stp"><button data-k="fs" data-d="-1">−</button><span id="vf"></span><button data-k="fs" data-d="1">+</button></div>
+<h5>Dãn dòng</h5>
+<div class="stp"><button data-k="lh" data-d="-1">−</button><span id="vl"></span><button data-k="lh" data-d="1">+</button></div>
+<h5>Font chữ</h5><select id="ff"><option value="'Times New Roman',serif">Times New Roman (Mặc định)</option><option value="'Noto Serif',Georgia,serif">Noto Serif</option><option value="'Lora',Georgia,serif">Lora</option><option value="'Be Vietnam Pro',sans-serif">Be Vietnam Pro</option></select>
+<h5>Màu chữ</h5><input type="color" id="tcol">
+
+<h5>Dàn trang</h5>
+<div class="seg"><button data-lay="1" title="Sách lật (2 trang)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h6M4 12h6M4 18h6M14 6h6M14 12h6M14 18h6"/></svg></button><button data-lay="0" title="Thanh trượt (cuộn)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+
+<h5>Tự động cuộn: <span id="aus">Tắt</span></h5><button class="wide" id="aub">▶ Bật tự động</button>
+<h5>Tốc độ cuộn</h5><input type="range" id="sp2" min="1" max="10"></div>
+
+<div id="ms" hidden>
+<div class="mh">Nhạc nền</div><button data-m="0"><i class="eq"><s></s><s></s><s></s></i><span><b>Trầm lắng</b><small>Âm trầm, êm dịu</small></span></button><button data-m="1"><i class="eq"><s></s><s></s><s></s></i><span><b>Thanh bình</b><small>Nốt nhẹ, thư thái</small></span></button><button data-m="2"><i class="eq"><s></s><s></s><s></s></i><span><b>Trang trọng</b><small>Hợp âm dày, uy nghi</small></span></button>
+<div class="mv">♪<input type="range" id="mvol" min="1" max="10"></div><button data-m="-1">■ Tắt nhạc</button></div>
+
+<div id="ls" hidden>
+<div class="lh"><b>Danh sách</b><button id="lx" title="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<div class="tabs"><button data-t="toc" class="on">Mục lục</button><button data-t="bm">Dấu trang</button><button data-t="nt">Ghi chú</button></div>
+<div id="lbd"></div></div>
+
+<div id="bw">
+<article id="book">
+<header class="ct">
+<div class="kick">Chương 11</div><h1>CÁI KHOẢNG CÁCH QUÁI ÁC!</h1><i class="gl"></i>
+<div class="ap"><button class="pl" aria-label="Phát / tạm dừng"><svg class="pp" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><svg class="ps" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+
+<div class="tr"><input type="range" class="sk" min="0" max="1000" value="0" aria-label="Tua">
+
+<div class="tm"><span class="cu">0:00</span><span class="du">0:00</span></div></div><button class="sd" aria-label="Tốc độ">1×</button><audio preload="metadata" src="assets/audio/c11.mp3"></audio></div>
+
+<div class="alab">♫ Nghe tóm tắt chương</div></header>
+<div id="txt">
+<p class="dc">Chúng ta đang kỷ niệm lần thứ 103 ngày sinh Chủ tịch Hồ Chí Minh.</p>
+<figure><img data-base="assets/img/c11/anh1" alt="" data-z><figcaption>Chân dung ảnh Bác Hồ</figcaption></figure>
+<p>Bác Hồ để lại cho đất nước, dân tộc và Đảng Cộng sản Việt Nam một gia tài đồ sộ: Tư tưởng Hồ Chí Minh. Cái cốt lõi của tư tưởng ấy, đối với Đảng Cộng sản cầm quyền, là dân - những con người bình thường, sống bình thường, có nhu cầu bình thường đồng thời chính là tác giả của tất cả biến đổi nhỏ, to của lịch sử.</p>
+<p>Gần dân - việc tưởng chừng trong tầm tay mọi cán bộ, đảng viên, lại đôi khi xa cách nghìn trùng. Bác Hồ quan tâm cái cốt lõi ấy không phải vô cớ. Nhất là cán bộ ở cương vị cao.</p>
+<p>Tôi nghe thuật một chuyện xảy ra cách nay ba chục năm: một cán bộ lãnh đạo thăm một hợp tác xã nông nghiệp, thấy chuồng lợn đầy lợn béo. Về sau, đồng chí lãnh đạo mới biết số lợn kia “huy động” từ nhà của xã viên, còn hợp tác xã thì chỉ có vài con lợn gầy.</p>
+<p>Sự lừa dối kiểu trên không phân chia làn ranh: Ngô Đình Diệm đến Ba Chúc khánh thành khu trù mật, đường vào khu toàn cây xanh, bệnh viện khang trang... Nhưng, khi Diệm lên trực thăng về Sài Gòn, cây xanh biến mất - những cây chặt trong vườn cắm xuống đất, làm sao sống được. Còn các bệnh nhân, thì là công chức tập trung lại, mặc áo quần (tự may), sau đó, “ai về nhà nấy”!</p>
+<figure><img data-base="assets/img/c11/anh2" alt="" data-z><figcaption>Phà Bính năm 1998</figcaption></figure>
+<p>Một lần, tôi kẹt ở phà Bính giữa trưa hè. Về Hà Nội, tôi phàn nàn với một vị lãnh đạo, vị ấy kinh ngạc: Anh nói sao, chớ tôi qua lại phà Bính cả chục bận, đâu phải chờ phà!</p>
+<p>Gần đây, một vị lãnh đạo gửi cho một vị lãnh đạo khác, cùng tầm cỡ lớn cả và cùng ở Hà Nội, một bức thư bàn công tác. Tám ngày sau, vị gửi thư gặp vị kia, hỏi bức thư. Bức thư không đến, nó ở đâu, chỉ các... “tiểu lại” mới biết.</p>
+<p>Sự ngăn cắt “vật lý” này có xu thế phát triển.</p>
+<p>Từ lãnh đạo đến dân, qua “bức tường” dày hơn mọi bức tường là cái khoảng cách quái ác - khoảng cách với dân đồng thời khoảng cách với tư tưởng Hồ Chí Minh. Những cuộc “đi làm việc”, “đi thăm hỏi” các nơi của lãnh đạo không khéo sẽ thành sự tiếp xúc với những lớp... “cách điện”!</p>
+<p class="dt"><em>5.1993</em></p></div>
+
+<section class="quiz">
+<h2>Câu hỏi tương tác</h2>
+<div class="qz" data-t="s" data-a="[1]">
+<p><b>Câu 1.</b> Đâu là biểu hiện rõ nhất của khoảng cách giữa cán bộ lãnh đạo và nhân dân? <small>(Chọn 1 đáp án)</small></p><label><input type="radio" name="q0" value="0"> A. Cán bộ lãnh đạo ít có thời gian làm việc tại địa phương.</label><label><input type="radio" name="q0" value="1"> B. Cán bộ lãnh đạo tiếp nhận thông tin qua những tầng nấc trung gian, không trực tiếp nắm bắt thực tế đời sống nhân dân.</label><label><input type="radio" name="q0" value="2"> C. Người dân chưa chủ động phản ánh những khó khăn trong cuộc sống.</label><label><input type="radio" name="q0" value="3"> D. Các địa phương chưa có đủ điều kiện để phát triển kinh tế.</label></div>
+<div class="qz" data-t="s" data-a="[2]">
+<p><b>Câu 2.</b> Một vị lãnh đạo đến thăm địa phương và được báo cáo rằng đời sống người dân đã được cải thiện đáng kể. Tuy nhiên, những hình ảnh và số liệu được chuẩn bị trước chuyến thăm lại không phản ánh đúng tình hình thực tế.<br>Theo tinh thần bài viết, vị lãnh đạo cần làm gì để hiểu đúng đời sống nhân dân? <small>(Chọn 1 đáp án)</small></p><label><input type="radio" name="q1" value="0"> A. Tiếp tục làm việc với những cán bộ phụ trách báo cáo.</label><label><input type="radio" name="q1" value="1"> B. Chỉ căn cứ vào những số liệu đã được tổng hợp.</label><label><input type="radio" name="q1" value="2"> C. Trực tiếp gặp gỡ người dân, tìm hiểu đời sống và kiểm chứng thông tin tại cơ sở.</label><label><input type="radio" name="q1" value="3"> D. Yêu cầu địa phương chuẩn bị một báo cáo chi tiết hơn.</label></div>
+<div class="qz" data-t="n" data-a="[1,1,2]">
+<p><b>Câu 3.</b> Nối mỗi tình huống với biểu hiện phù hợp. <small>(Bấm một tình huống, rồi bấm biểu hiện cần nối)</small></p>
+<div class="mc"><svg class="mln" aria-hidden="true"></svg>
+<div class="mcol"><b>Tình huống</b><button type="button" class="ml">1. Chuồng lợn hợp tác xã có nhiều lợn béo được huy động từ nhà xã viên.</button><button type="button" class="ml">2. Cây xanh được mang từ vườn nhà đến trồng tạm để đón lãnh đạo.</button><button type="button" class="ml">3. Lãnh đạo không phải chờ phà như người dân.</button></div>
+<div class="mcol"><b>Biểu hiện</b><button type="button" class="mr">A. Thiếu tiếp xúc trực tiếp với thực tế.</button><button type="button" class="mr">B. Thành tích được dàn dựng, không phản ánh đúng thực tế.</button><button type="button" class="mr">C. Điều kiện sống khác biệt khiến lãnh đạo khó cảm nhận khó khăn của dân.</button></div></div></div>
+<div class="qa"><button class="chk" disabled>Xem kết quả</button><button class="rst">Làm lại</button></div>
+<div class="res"></div></section></article></div>
+<button class="nv l" id="pv">‹</button><button class="nv r" id="nx">›</button>
+<div id="bot"><button class="m" id="pv2">‹</button>
+<div class="pr"><i id="pb"></i></div><span id="pt"></span><button class="m" id="nx2">›</button></div><button id="up" hidden>↑</button></div>
+
+<div id="tb" hidden><button class="c h0" data-c="0"></button><button class="c h1" data-c="1"></button><button class="c h2" data-c="2"></button><button class="c h3" data-c="3"></button><button class="dl" data-d="1">✕ Xóa</button><button class="nn">✎ Ghi chú</button><button class="lk">Tra nghĩa</button></div>
+<div id="dict" hidden></div>
+
+<div id="nb" hidden>
+<p class="nq" id="nq"></p><textarea id="nta" rows="3" placeholder="Nhập ghi chú…"></textarea>
+<div class="nr"><button class="pri sm" id="nsv">Lưu</button><button id="ndl">Xóa</button><button id="ncl">Đóng</button></div></div>
+<div id="lb" hidden></div>
+<div id="ts" hidden></div>
+<script src="js/app.js"></script></body></html>

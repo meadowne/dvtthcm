@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="vi" data-theme="light"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chủ Tịch Hồ Chí Minh Và Lớp Trẻ Miền Nam · Đến với tư tưởng Hồ Chí Minh</title>
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("hcm_c2")).th||"light"}catch(e){}</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Lora:ital@0;1&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body data-page="c6" data-i="7">
+<div id="rd">
+<div id="bar"><button id="bh" data-tip="Trang chủ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></button><button id="bt" data-tip="Mục lục · Dấu trang · Ghi chú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h16"/></svg></button>
+<div class="ttl"><b>Đến với tư tưởng Hồ Chí Minh</b><small>Trần Bạch Đằng</small></div><span class="fx"><button id="bm" data-tip="Nhạc nền"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></button><button id="bs" data-tip="Tìm kiếm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button id="bk" data-tip="Đánh dấu tiến độ đọc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button id="bg" data-tip="Tùy chỉnh giao diện"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button><button id="bf" data-tip="Toàn màn hình"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></span></div>
+
+<div id="sb" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="sq" placeholder="Tìm trong chương…" autocomplete="off"><span id="sn"></span><button id="sa" title="Kết quả trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></button><button id="sz" title="Kết quả sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><button id="sx" title="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+
+<div id="ps" hidden>
+<h5>Chủ đề màu sắc</h5>
+<div class="sws"><button class="sw0" data-th="light" data-tip="Sáng"></button><button class="sw1" data-th="sepia" data-tip="Sepia"></button><button class="sw2" data-th="dark" data-tip="Tối"></button></div>
+<h5>Cỡ chữ</h5>
+<div class="stp"><button data-k="fs" data-d="-1">−</button><span id="vf"></span><button data-k="fs" data-d="1">+</button></div>
+<h5>Dãn dòng</h5>
+<div class="stp"><button data-k="lh" data-d="-1">−</button><span id="vl"></span><button data-k="lh" data-d="1">+</button></div>
+<h5>Font chữ</h5><select id="ff"><option value="'Times New Roman',serif">Times New Roman (Mặc định)</option><option value="'Noto Serif',Georgia,serif">Noto Serif</option><option value="'Lora',Georgia,serif">Lora</option><option value="'Be Vietnam Pro',sans-serif">Be Vietnam Pro</option></select>
+<h5>Màu chữ</h5><input type="color" id="tcol">
+
+<h5>Dàn trang</h5>
+<div class="seg"><button data-lay="1" title="Sách lật (2 trang)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h6M4 12h6M4 18h6M14 6h6M14 12h6M14 18h6"/></svg></button><button data-lay="0" title="Thanh trượt (cuộn)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+
+<h5>Tự động cuộn: <span id="aus">Tắt</span></h5><button class="wide" id="aub">▶ Bật tự động</button>
+<h5>Tốc độ cuộn</h5><input type="range" id="sp2" min="1" max="10"></div>
+
+<div id="ms" hidden>
+<div class="mh">Nhạc nền</div><button data-m="0"><i class="eq"><s></s><s></s><s></s></i><span><b>Trầm lắng</b><small>Âm trầm, êm dịu</small></span></button><button data-m="1"><i class="eq"><s></s><s></s><s></s></i><span><b>Thanh bình</b><small>Nốt nhẹ, thư thái</small></span></button><button data-m="2"><i class="eq"><s></s><s></s><s></s></i><span><b>Trang trọng</b><small>Hợp âm dày, uy nghi</small></span></button>
+<div class="mv">♪<input type="range" id="mvol" min="1" max="10"></div><button data-m="-1">■ Tắt nhạc</button></div>
+
+<div id="ls" hidden>
+<div class="lh"><b>Danh sách</b><button id="lx" title="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<div class="tabs"><button data-t="toc" class="on">Mục lục</button><button data-t="bm">Dấu trang</button><button data-t="nt">Ghi chú</button></div>
+<div id="lbd"></div></div>
+
+<div id="bw">
+<article id="book">
+<header class="ct">
+<div class="kick">Chương 6</div><h1>CHỦ TỊCH HỒ CHÍ MINH VÀ LỚP TRẺ MIỀN NAM</h1><i class="gl"></i>
+<div class="ap"><button class="pl" aria-label="Phát / tạm dừng"><svg class="pp" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><svg class="ps" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+
+<div class="tr"><input type="range" class="sk" min="0" max="1000" value="0" aria-label="Tua">
+
+<div class="tm"><span class="cu">0:00</span><span class="du">0:00</span></div></div><button class="sd" aria-label="Tốc độ">1×</button><audio preload="metadata" src="assets/audio/c6.mp3"></audio></div>
+
+<div class="alab">♫ Nghe tóm tắt chương</div></header>
+<div id="txt">
+<p class="dc">Tôi không muốn dùng bài viết này để nhắc những kỷ niệm thắm thiết, thiêng liêng mà lớp trẻ miền Nam nói chung, lớp trẻ Thành phố Hồ Chí Minh nói riêng giữ trong lòng quan hệ với Bác Hồ - nhiều tài liệu, tranh ảnh đã nói.</p>
+<p>Từ Sài Gòn ra đi tìm đường cứu nước, khi nước được cứu rồi, Người không còn dịp nào trở lại mảnh đất nam vĩ tuyến 17 và đặc biệt thành phố bây giờ mang tên Người - nơi cung cấp cho anh thanh niên Nguyễn Tất Thành những thông số mới giúp một nhà nho hiểu đâu là lối ra lúc Tổ quốc chìm trong bóng đen. Chủ tịch Hồ Chí Minh - sau này, khi trở thành lãnh tụ dân tộc, quốc gia và Đảng - nhớ miền Nam bằng cái day dứt của tuổi đôi mươi. “<em>Nam Bộ trong trái tim tôi</em>”, Chủ tịch thổ lộ bao tâm tư qua tuyên bố đẫm nước mắt ấy ngay vào buổi Nam Bộ đầu tiên nổ súng kháng chiến. Và, cho đến ngày Người yên nghỉ, miền Nam - Nam bộ - Sài Gòn đeo đẳng Người bởi đây “<em>đi trước về sau</em>”. Chúng ta quả quyết như anh Tố Hữu đã khái quát: <em>Bác nhớ miền Nam, nỗi nhớ nhà.</em> Cái mà Bác ân hận là chưa trở lại <em>ngôi nhà</em> thân thiết.</p>
+<p>Tuy nhiên, Bác gửi gắm cho lớp trẻ miền Nam bao nhiêu hoài bão. Đừng hiểu từng chữ từng lời của Bác nhớ đến miền Nam, đến lớp trẻ chỉ nhắm vào một đối tượng cụ thể, vào một hoàn cảnh cụ thể. Không! Bác nói với miền Nam, với lớp trẻ miền Nam trong tầm nhìn vô tận.</p>
+<p>Miền Nam là vùng đất trẻ nhất nước, ở đây, những gì tinh anh của dân tộc mới có thể chịu đựng nổi thử thách cực kỳ khốc liệt. Với thiên nhiên, chính là bàn tay lao động và sự cần cù biến đầm lầy, đầy thú dữ và âm khí thành vườn ruộng, phố chợ, đường sá, kênh đào để khi bản đồ Tổ quốc mở rộng thì phần giang sơn này đã cung cấp cho cả nước lượng hàng hóa nông nghiệp không đâu sánh bằng. Với xã hội, ở đây hồn Việt Nam lắng sâu đến mức dù chủ nghĩa tư bản đặt chân lên đầu tiên vẫn không triệt phá nổi sự gắn bó với Tổ quốc Việt Nam, qua thời gian cực dày, và qua thử thách cần cả máu. Nguyễn Tất Thành, Nguyễn Ái Quốc, Hồ Chí Minh, nhận thức hiện thực ấy vừa từ tấm lòng vừa với phân tích khoa học.</p>
+<p>Lớp trẻ miền Nam, sản phẩm của vùng đất trẻ. Những hai cái “<em>trẻ</em>” quy tụ vào các thế hệ thanh niên miền Nam. Chẳng phải vô cớ mà Việt Nam Thanh niên Cách mạng Đồng chí hội nảy nở trước hết giữa Sài Gòn - sứ giả do lãnh tụ Nguyễn Ái Quốc phái về, như: Phạm Văn Đồng, Ung Văn Khiêm...</p>
+<p>Miền Nam là xứ sở của đổi mới. Lớp trẻ miền Nam là chủ lực của đổi mới. Đó là dấu ấn của lịch sử: ở đây, không sống quá lâu trong tiếng ru của Nho giáo, không bị khuôn quan lại và đẳng cấp úp chụp; ở đây, Nguyễn Đình Chiểu nổi tiếng, chỉ với chân tú tài, một ông lang mù lòa. Ở đây, Trương Định từ chức danh cai quản một nông trường vọt lên hàng Đại Nguyên Soái. Ở đây, một Trần Văn Giàu thoát ngục Tà Lài, lãnh đạo cả một cuộc tổng khởi nghĩa, chưa được “<em>sắc phong</em>” chính thức... Ở đây, một học sinh trung học Trần Văn Ơn, một tín đồ Phật giáo Quách Thị Trang, một người thợ Nguyễn Văn Trỗi được cả nước tấn phong danh hiệu anh hùng. Ở đây, một Thích Quảng Đức hóa thành đuốc sống. Kể làm sao cho hết.</p>
+<figure><img data-base="assets/img/c6/anh1" alt="" data-z><figcaption>Học sinh Sài Gòn tập trung mít tinh, tưởng niệm Trần Văn Ơn vào tháng 1/1950 (Ảnh AI)</figcaption></figure>
+<p>Miền Nam và lớp trẻ miền Nam yêu cách mạng, yêu nước, yêu chủ nghĩa xã hội, yêu Đảng qua biểu tượng Hồ Chí Minh. Trong quá khứ, hàng triệu người đánh đổi tất cả cho lẽ sống quang vinh ấy. Yêu thật sâu nhưng không yêu mù quáng. Sự phân biệt trắng đen như bản chất con người miền Nam: Cách mạng phải ra cách mạng, đất nước phải ra đất nước, chủ nghĩa xã hội phải ra chủ nghĩa xã hội, Đảng phải ra Đảng tiền phong cả trí tuệ và phẩm chất, như Bác Hồ cho đến hơi thở cuối cùng vẫn giữ vẹn.</p>
+<p>Miền Nam, Nam bộ, Thành phố Hồ Chí Minh chưa bao giờ rời chức năng căn cứ địa cách mạng - theo ý nghĩa sức mạnh vươn lên vì sự nghiệp xã hội chủ nghĩa và lớp trẻ miền Nam, Nam Bộ, Thành phố Hồ Chí Minh chính là đội xung kích. Tôi không cường điệu, bởi lịch sử đã hơn một lần xác nhận. Để khỏi bị quy là địa phương chủ nghĩa, tôi xin nói rõ: địa bàn này thu dụng và cảm hóa tất cả những ai có thiện chí; tỷ lệ người không sinh sống hai, ba đời ở khu vực chắc chắn không thấp.</p>
+<p>Di sản của Chủ tịch Hồ Chí Minh để lại cho chúng ta - cho miền Nam và thanh niên miền Nam - thật đồ sộ. Chúng ta bảo vệ chủ nghĩa xã hội, bảo vệ Đảng đến cùng và đồng thời chúng ta cũng kiên định quan điểm thải loại những gì không phải chủ nghĩa xã hội, không phải Đảng ra khỏi đời sống.</p>
+<p>Một lời khuyên của tôi - đã quá xa tuổi để vinh dự làm thanh niên - với bạn trẻ: Gọn nhất, chúng ta cùng đọc lại tác phẩm “<em>Sửa đổi lề lối làm việc</em>” ký tên XYZ - tức Bác Hồ, viết cách nay 42 năm.</p>
+<figure><img data-base="assets/img/c6/anh2" alt="" data-z><figcaption>Tác phẩm Sửa đổi lối làm việc của Chủ tịch Hồ Chí Minh</figcaption></figure>
+<p>Và, tôi tin, các bạn trẻ sẽ thở phào: Nhà tiên tri vĩ đại!</p>
+<p>Chúng ta - các bạn trẻ và lứa tuổi “<em>cứng cạy</em>” như tôi - đấu tranh cho tư tưởng Hồ Chí Minh, tức đấu tranh cho chủ nghĩa xã hội, cho vai trò lãnh đạo không thay thế của Đảng Cộng sản Việt Nam.</p>
+<p class="dt"><em>12.1989</em></p></div>
+
+<section class="quiz">
+<h2>Câu hỏi tương tác</h2>
+<div class="qz" data-t="m" data-a="[0, 1, 3]">
+<p><b>Câu 1.</b> Theo nội dung bài viết, những đặc điểm nào tiêu biểu cho lớp trẻ miền Nam? <small>(Chọn nhiều đáp án)</small></p><label><input type="checkbox" name="q0" value="0"> A. Có tinh thần yêu nước và gắn bó với dân tộc.</label><label><input type="checkbox" name="q0" value="1"> B. Có tinh thần tiên phong, năng động trong công cuộc đổi mới.</label><label><input type="checkbox" name="q0" value="2"> C. Luôn tiếp nhận mọi quan điểm một cách thụ động, thiếu sự phân biệt đúng sai.</label><label><input type="checkbox" name="q0" value="3"> D. Có bản lĩnh được hình thành qua những thử thách của thiên nhiên và lịch sử.</label></div>
+<div class="qz" data-t="f" data-a="[0, 1, 0, 1]">
+<p><b>Câu 2.</b> Dựa vào bài viết, hãy xác định tính Đúng hoặc Sai của các nhận định sau: <small>(Chọn Đúng hoặc Sai cho từng ý)</small></p>
+<div class="st"><span>A. Sau khi đất nước giành được độc lập, Chủ tịch Hồ Chí Minh vẫn chưa có dịp trở lại miền Nam.</span><label><input type="radio" name="q1_0" value="0"> Đúng</label><label><input type="radio" name="q1_0" value="1"> Sai</label></div>
+<div class="st"><span>B. Những kỳ vọng của Chủ tịch Hồ Chí Minh đối với lớp trẻ miền Nam chỉ giới hạn trong một hoàn cảnh lịch sử cụ thể.</span><label><input type="radio" name="q1_1" value="0"> Đúng</label><label><input type="radio" name="q1_1" value="1"> Sai</label></div>
+<div class="st"><span>C. Tác giả khẳng định tình yêu cách mạng và đất nước không đồng nghĩa với sự tin tưởng mù quáng.</span><label><input type="radio" name="q1_2" value="0"> Đúng</label><label><input type="radio" name="q1_2" value="1"> Sai</label></div>
+<div class="st"><span>D. Tác giả cho rằng vai trò xung kích của thanh niên miền Nam chỉ tồn tại trong thời kỳ đấu tranh giành độc lập.</span><label><input type="radio" name="q1_3" value="0"> Đúng</label><label><input type="radio" name="q1_3" value="1"> Sai</label></div></div>
+<div class="qz" data-t="s" data-a="[1]">
+<p><b>Câu 3.</b> Ở cuối bài viết, tác giả khuyên thế hệ trẻ đọc lại tác phẩm nào của Chủ tịch Hồ Chí Minh? <small>(Chọn 1 đáp án)</small></p><label><input type="radio" name="q2" value="0"> A. Đường Kách mệnh.</label><label><input type="radio" name="q2" value="1"> B. Sửa đổi lối làm việc.</label><label><input type="radio" name="q2" value="2"> C. Nhật ký trong tù.</label><label><input type="radio" name="q2" value="3"> D. Bản án chế độ thực dân Pháp.</label></div>
+<div class="qa"><button class="chk" disabled>Xem kết quả</button><button class="rst">Làm lại</button></div>
+<div class="res"></div></section></article></div>
+<button class="nv l" id="pv">‹</button><button class="nv r" id="nx">›</button>
+<div id="bot"><button class="m" id="pv2">‹</button>
+<div class="pr"><i id="pb"></i></div><span id="pt"></span><button class="m" id="nx2">›</button></div><button id="up" hidden>↑</button></div>
+
+<div id="tb" hidden><button class="c h0" data-c="0"></button><button class="c h1" data-c="1"></button><button class="c h2" data-c="2"></button><button class="c h3" data-c="3"></button><button class="dl" data-d="1">✕ Xóa</button><button class="nn">✎ Ghi chú</button><button class="lk">Tra nghĩa</button></div>
+<div id="dict" hidden></div>
+
+<div id="nb" hidden>
+<p class="nq" id="nq"></p><textarea id="nta" rows="3" placeholder="Nhập ghi chú…"></textarea>
+<div class="nr"><button class="pri sm" id="nsv">Lưu</button><button id="ndl">Xóa</button><button id="ncl">Đóng</button></div></div>
+<div id="lb" hidden></div>
+<div id="ts" hidden></div>
+<script src="js/app.js"></script></body></html>

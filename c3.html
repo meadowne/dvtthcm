@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="vi" data-theme="light"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Một Ngày Hội Lớn Diễn Ra Như Thế Đó... · Đến với tư tưởng Hồ Chí Minh</title>
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("hcm_c2")).th||"light"}catch(e){}</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Lora:ital@0;1&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body data-page="c3" data-i="4">
+<div id="rd">
+<div id="bar"><button id="bh" data-tip="Trang chủ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></button><button id="bt" data-tip="Mục lục · Dấu trang · Ghi chú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h16"/></svg></button>
+<div class="ttl"><b>Đến với tư tưởng Hồ Chí Minh</b><small>Trần Bạch Đằng</small></div><span class="fx"><button id="bm" data-tip="Nhạc nền"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></button><button id="bs" data-tip="Tìm kiếm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button id="bk" data-tip="Đánh dấu tiến độ đọc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button id="bg" data-tip="Tùy chỉnh giao diện"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button><button id="bf" data-tip="Toàn màn hình"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></span></div>
+
+<div id="sb" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="sq" placeholder="Tìm trong chương…" autocomplete="off"><span id="sn"></span><button id="sa" title="Kết quả trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></button><button id="sz" title="Kết quả sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><button id="sx" title="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+
+<div id="ps" hidden>
+<h5>Chủ đề màu sắc</h5>
+<div class="sws"><button class="sw0" data-th="light" data-tip="Sáng"></button><button class="sw1" data-th="sepia" data-tip="Sepia"></button><button class="sw2" data-th="dark" data-tip="Tối"></button></div>
+<h5>Cỡ chữ</h5>
+<div class="stp"><button data-k="fs" data-d="-1">−</button><span id="vf"></span><button data-k="fs" data-d="1">+</button></div>
+<h5>Dãn dòng</h5>
+<div class="stp"><button data-k="lh" data-d="-1">−</button><span id="vl"></span><button data-k="lh" data-d="1">+</button></div>
+<h5>Font chữ</h5><select id="ff"><option value="'Times New Roman',serif">Times New Roman (Mặc định)</option><option value="'Noto Serif',Georgia,serif">Noto Serif</option><option value="'Lora',Georgia,serif">Lora</option><option value="'Be Vietnam Pro',sans-serif">Be Vietnam Pro</option></select>
+<h5>Màu chữ</h5><input type="color" id="tcol">
+
+<h5>Dàn trang</h5>
+<div class="seg"><button data-lay="1" title="Sách lật (2 trang)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h6M4 12h6M4 18h6M14 6h6M14 12h6M14 18h6"/></svg></button><button data-lay="0" title="Thanh trượt (cuộn)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+
+<h5>Tự động cuộn: <span id="aus">Tắt</span></h5><button class="wide" id="aub">▶ Bật tự động</button>
+<h5>Tốc độ cuộn</h5><input type="range" id="sp2" min="1" max="10"></div>
+
+<div id="ms" hidden>
+<div class="mh">Nhạc nền</div><button data-m="0"><i class="eq"><s></s><s></s><s></s></i><span><b>Trầm lắng</b><small>Âm trầm, êm dịu</small></span></button><button data-m="1"><i class="eq"><s></s><s></s><s></s></i><span><b>Thanh bình</b><small>Nốt nhẹ, thư thái</small></span></button><button data-m="2"><i class="eq"><s></s><s></s><s></s></i><span><b>Trang trọng</b><small>Hợp âm dày, uy nghi</small></span></button>
+<div class="mv">♪<input type="range" id="mvol" min="1" max="10"></div><button data-m="-1">■ Tắt nhạc</button></div>
+
+<div id="ls" hidden>
+<div class="lh"><b>Danh sách</b><button id="lx" title="Đóng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<div class="tabs"><button data-t="toc" class="on">Mục lục</button><button data-t="bm">Dấu trang</button><button data-t="nt">Ghi chú</button></div>
+<div id="lbd"></div></div>
+
+<div id="bw">
+<article id="book">
+<header class="ct">
+<div class="kick">Chương 3</div><h1>MỘT NGÀY HỘI LỚN DIỄN RA NHƯ THẾ ĐÓ...</h1><i class="gl"></i>
+<div class="ap"><button class="pl" aria-label="Phát / tạm dừng"><svg class="pp" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><svg class="ps" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+
+<div class="tr"><input type="range" class="sk" min="0" max="1000" value="0" aria-label="Tua">
+
+<div class="tm"><span class="cu">0:00</span><span class="du">0:00</span></div></div><button class="sd" aria-label="Tốc độ">1×</button><audio preload="metadata" src="assets/audio/c3.mp3"></audio></div>
+
+<div class="alab">♫ Nghe tóm tắt chương</div></header>
+<div id="txt">
+<p class="dc">Sau buổi lễ chính thức - lần đầu tiên ở Nam bộ - mừng thọ Chủ tịch Hồ Chí Minh 57 tuổi do Ủy ban kháng chiến Nam bộ tổ chức thật ấm cúng trên bờ kinh Dương Văn Dương giữa Đồng Tháp Mười bát ngát, ngày 19 tháng 5 mau chóng thành lệ thâm nhập vào nền văn hóa dân tộc ở phần đất phía cực nam của Tổ Quốc, do cách xa nơi phát tích nên khát khao cái gì thuộc về cội nguồn, toàn vẹn...</p>
+<p>Ngót thế kỷ, nhân dân Nam bộ mong chờ lãnh tụ - có bộ phận nhân dân gọi là “minh chủ”, là “thầy” theo kiểu suy nghĩ riêng. Nhu cầu giải thoát vốn cấp thiết suốt quá trình bị đô hộ, càng về sau càng chín muồi hơn, nhất là khi nhu cầu ấy đứng trước hai tiền đề mang tính thời đại và là nội dung của một quá trình: độc lập dân tộc và chủ nghĩa xã hội.</p>
+<p>Bao nhiêu nhân vật đã xuất hiện trong thực tế và trong truyền thuyết. Hy vọng vội lóe rồi vụt tắt. Lịch sử như một dòng lũ, còn những con người bằng xương bằng thịt thì giống cánh bèo. Sấm giảng hứa hẹn đủ điều nhưng phải chờ. Hoặc giả, chờ đợi quá mỏi mòn thì rốt cuộc vẫn có chỗ đổ vơi bớt nỗi niềm: bên kia thế giới - nơi có một trật tự tuyệt vời, theo ý nguyện của từng người...</p>
+<p>Nam bộ nảy sinh nhiều tôn giáo; trong một ý nghĩa nào đó, là sự phàn ánh nhu cầu giải thoát mang tính quần chúng sâu sắc. Tất nhiên có buôn thần bán thánh, có bóc lột lòng tin của nhân dân và có luôn sự cả tin.</p>
+<p>Cuộc sống vẫn giữ vai trò thử thách của nó. Những cái gì tỏ ra không đủ khả năng tồn tại thì đã tan biến hoặc dạt bên lề. Và, cuộc sống cũng chỉ định con đường và phương pháp cứu rỗi khoa học nhất. Suốt thế kỷ ấy, trên quê hương, từng thấp thoáng bóng cờ Cần Vương, từng lay động tiếng mõ và ánh đuốc nông dân kiên quyết dấn thân mà lòng nhiệt thành lại không chủ đích, từng ngân nga điệu buồn mất nước tái tê, từng chập chờn những kiểu mẫu cứu nước, cứu đời hoặc vay mượn nơi này nơi khác, hoặc mơ hồ như làn khói trầm, hoặc quái đản như những đồng bóng...</p>
+<p>Toàn bộ thực tiễn ấy có một giá trị lớn là nó định lượng vai trò của giai cấp công nhân ngay khi giai cấp công nhân còn ít ỏi về số. Các cuộc đấu tranh mới của đội quân trẻ hình như là điềm báo trước một cái gì chưa hề xảy ra - hết sức ghê gớm...</p>
+<p>Nguyễn Ái Quốc nổi bật trong các ngôi sao. Người ta gọi Người là cứu tinh. Quần chúng đã không thất vọng: Năm 1930, bộ tham mưu do Người sáng lập và đứng đầu cáng đáng vai trò mà chỉ trong một thời gian ngắn, đã được xác định, ánh sáng tương lai trong tầm nhìn và vũ khí chiến thắng trong tầm tay của mọi người. Lịch sử rút ngắn dặm trường, biến động dốn dập. Mười lăm năm sau cái ngày Đảng Cộng sản ra đời, nước Việt Nam giành được độc lập.</p>
+<figure><img data-base="assets/img/c3/anh1" alt="" data-z><figcaption>Lãnh tụ Hồ Chí Minh, ngọn hải đăng soi đường giải phóng dân tộc, đáp ứng trọn vẹn khát vọng độc lập và ấm no bao đời của nhân dân Nam Bộ.</figcaption></figure>
+<div class="sep">✦ ✦ ✦</div>
+<p>Quần chúng Nam bộ say mê lãnh tụ. Lòng khao khát được thỏa mãn đầy đủ. Sự tin cậy - đến độ tín ngưỡng - của quần chúng đối với Người vì một lẽ giản dị: Người là lãnh tụ duy nhất cho đến lúc đó nói đến những gì mà quần chúng nói, tin cậy - cũng đến độ tín ngưỡng - sức mạnh của quần chúng, ham muốn tột bậc tạo lập một xã hội công bằng, hạnh phúc, trong đó ai cũng ăn no và ăn ngon, mặc ấm và mặc đẹp, ai ai cũng được học hành...</p>
+<p>Với Cụ Hồ - lúc Nam bộ mới kháng chiến, tiếng Bác chưa phổ biến lắm - nhân dân ta vĩnh viễn dứt kiếp trâu cày ngực cưỡi, trở lại thân phận con người, đầu ngẩng cao. Nếu ở nơi nào và vào lúc nào đó, kiếp người chưa khôi phục đầy đủ tư thế phải có của nó thì ít ra con người cũng có những điều kiện cơ bản nhất để khôi phục. Bây giờ, chúng ta gọi là kỷ nguyên Hồ Chí Minh, lúc đó, chúng ta chỉ biết hát: “Dân Nam ơi, biết ơn Cụ Hồ đời đời...”.</p>
+<div class="sep">✦ ✦ ✦</div>
+<p>Trở lại ý định của bài viết này: tổ chức lễ sinh nhật Bác trong tù.</p>
+<p>Khó hình dung hết câu chuyện mà tôi đang kể nếu không nhắc lại vài hàng về khám Ca-ti-na. Ngày nay, trên nền cũ của khám là Sở Văn hóa Thông tin thành phố Sài Gòn. Trước kia, Ca-ti-na nổi tiếng ngang với Côn-Lôn, Khám Lớn. Có khi còn hơn. Là một lò sát sinh khủng khiếp, Ca-ti-na - tên khám lấy tên đường và tên đường lấy tên một viên Thống chế Pháp - đối diện với nhà thờ lớn nhất ở Nam bộ. Sơ khởi - trước 1945 - đây chỉ là một cái bót lính kín. Sau 1945, Ca-ti-na được mở rộng phạm vi - cơ sở giam giữ và tra tấn cũng như quyền hành. Nó trở thành trung tâm mật thám toàn Đông Dương.</p>
+<p>Ở đây, tù nhân bị nhục hình và họ chỉ có hai việc trong ngày: lên phòng tra và thoi thóp ở góc khám. Đêm đêm, bọn lính kín - thứ Việt gian gian ác nhất lúc đó, thứ lính giết người lai tạp khắp các thuộc địa Pháp - lôi đi một số người và xả vào ho tràng Mi Mát hay Xten ở cầu Bình Lợi hoặc cầu An Lạc. Máu các chiến sĩ yêu nước nhuộm các phòng tra tấn, rồi nhuộm bãi cỏ ven sông. Vài hôm sau, xác họ trôi dạt trên vàm Quán Cơm hay Nhà Bè nếu không được nhân dân lén vớt lên chôn cất.</p>
+<p>Cò Ba-de ngự trị khá dai ở Ca-ti-na trước khi lãnh phát súng trừ gian vang dội của nhóm công tác La Văn Liếm. Tên Tây lai này thích thú những “phát minh” gần như bất tận trong khoa tra tấn. Nào là “lộn mề gà”, nào “đi tàu bay”, “tàu lặn”, nào “chày vố”, “dầu chá quảy”, nào “nhảy Rum-ba” v.v... Hắn khoe khoang không ngoa rằng chỉ cần nửa tiếng đống hồ, các “bơ- ri-gát” (đội) của hắn biến một người thành một khối thịt mềm nhũn, một chiếc áo rách.</p>
+<p>Khám Ca-ti-na, với trên dưới một trăm thước vuông, gồm một sân, hai xà lim lớn, mười tám xà lim nhỏ, ba đường hành lang hẹp, có lúc địch nhốt đến tám trăm tù.</p>
+<figure><img data-base="assets/img/c3/anh2" alt="" data-z><figcaption>Bót Ca-ti-na - "lò sát sinh" khét tiếng giữa lòng Sài Gòn xưa, nơi giam giữ và tra tấn dã man hàng trăm chiến sĩ cách mạng, đồng bào yêu nước.</figcaption></figure>
+<p>Đã vào mùa mưa, nhưng Sài Gòn vẫn oi bức, Ca-ti-na lúc nhúc người, hơi bốc lên đọng thành nước trên trần khám.</p>
+<div class="gal">
+<figure><img data-base="assets/img/c3/gal1" alt="" data-z><figcaption>Hình ảnh Đồng Tháp Mười.</figcaption></figure>
+<figure><img data-base="assets/img/c3/gal2" alt="" data-z><figcaption>Bót Ca-ti-nát ở TP. Hồ Chí Minh.</figcaption></figure>
+<figure><img data-base="assets/img/c3/gal3" alt="" data-z><figcaption>Đảng lãnh đạo phong trào đấu tranh chính trị ở đô thị Sài Gòn - Gia Định (1969 - 1972).</figcaption></figure>
+</div>
+<p>Tuy nhiên, sáng ngày 19 tháng 5, bọn chúa ngục sửng sốt. Sân khám được lau chùi sạch bóng. Tù nhân giữ trật tự nghiêm chỉnh khác thường. Tất cả đều mặc quần áo. Đó là điều đặc biệt nhất, bởi mọi ngày, họ đều trần truồng. Số thường phạm - kể luôn số thường phạm Quốc dân đảng Tưởng Giới Thạch bị bắt do buôn lậu á phiện - xếp ve, mà bọn chúa ngục hiểu rằng không phải chúng sợ một quyền lực nào đó: trong khám này, chúng là trời mà!</p>
+<p>Bữa ăn trưa tiến hành trong yên tĩnh. Tù nhân lần lượt đến nhận “ca-rê” của mình, không có cảnh thường phạm xông lên cướp cần xé cơm, xô khò mắm và số tù chinh tạ - thương tật đầy người - lặng lẽ nhặt lấy từng hột cơm vung vãi trộn lẫn nước tiểu nhớp nháp trên sân. Cầu xí được quét dọn, đám giòi luôn luôn lổn ngổn đã biến mất. Bữa ăn chiều cũng yên tĩnh như thế.</p>
+<p>Bọn chúa ngục báo động. Xe vòi rồng chĩa các ống xịt nước lớn bằng miệng tộ qua song sắt. Lính “mặt gạch” lăm lăm tiểu liên yểm trợ cho lính kín, cũng lăm lăm súng lục ào vô các xó xĩnh. Cuộc lục soát kéo dài cả giờ. Chẳng có gì khả nghi, dù là một âm mưu làm loạn, phá khám hay một cuộc tuyên truyền cộng sản.</p>
+<p>Tên chúa ngục Tô-ma bắt buộc phải hỏi anh Nguyễn Ngọc Nhựt.</p>
+<p>Nguyễn Ngọc Nhựt, ủy viên xã hội trong Ủy ban kháng chiến hành chính Nam bộ, đại biểu của phái đạo Cao Đài Bến Tre tham gia kháng chiến, con của giáo chủ Nguyễn Ngọc Tương, là một trí thức từ Pháp trở về. Anh bị bắt ở Cái Béo, giữa Đồng Tháp Mười, trong cuộc hành quân nhảy dù lớn của quân Pháp. Lúc mới bị bắt, anh khai tên Nguyễn Văn Quyên, giáo viên. Nhưng, sau đó địch biết anh và cũng do đó, anh trở thành nhân vật đại biểu cao nhất của tù trong khám.</p>
+<p>Anh Nhựt trả lời Tô-ma như sau: Các ông không thể nào hiểu được, dù tôi có giải thích suốt ngày. Chẳng lẽ những người tù không phải là người Việt Nam sao?</p>
+<p>Tô-ma cũng là người Việt Nam nhưng quả y không hiểu cái gì đang xảy ra, cho đến đêm hôm đó...</p>
+<p>- Toàn thể chú ý! Lễ chào cờ bắt đầu... Nghiêm, chào... chào! ... Thôi. Một phút mặc niệm các chiến sĩ và đồng bào yêu nước bỏ mình vì sự nghiệp giải phóng dân tộc... Phút mặc niệm bắt đầu... Thôi. Toàn thể hướng về phía Bắc, hướng về Bác Hồ vĩ đại kính yêu!</p>
+<p>Gai ốc nổi đầy người chúng tôi. Anh Thìn, một cán bộ quân sự, điều khiển lễ khai mạc. Lễ khai mạc ngày hội lớn, giữa Sài Gòn, trong khám Ca-ti-na. Chúng tôi, tùy theo tuổi đời, dự nhiều lần các buổi lễ mà phần mở đầu tương tự nhưng chắc chắn khó có lần nào cho chúng tôi cảm giác lâng lâng, cho chúng tôi sự xúc động lạ kỳ đến như vậy.</p>
+<p>Tất nhiên, sung sướng quá thì khóc. Tiếng khóc rấm rức chạy dài khắp khám.</p>
+<p>Khám nữ - cách chúng tôi vài mươi thước - đang cử hành lễ. Sau này, chúng tôi biết việc đó, cũng như chúng tôi biết việc đó ở Khám Lớn, cùng lúc với chúng tôi.</p>
+<p>Anh Nguyễn Ngọc Nhựt là diễn giả của buổi lễ. Anh nói qua thân thể, sự nghiệp, đức độ của Cụ Hồ, lòng ưu ái của Cụ Hồ đối với Nam bộ. Anh động viên tù giữ vững tinh thần, đoàn kết và giúp đỡ nhau. Anh nói với tù thường phạm về, thế nào là lẽ sống theo gương Cụ Hồ. Anh lưu ý mọi người, rằng sang năm Cụ Hồ sẽ thọ lục tuần, cái tuổi mà thói quen của dân tộc cho nó ý nghĩa của trường thọ và thông thái, già dặn và viên mãn.</p>
+<p>Cả khám lắng nghe. Nói cho đúng, chỉ có xà lim lớn số 7 là nghe trọn vẹn, còn các xà lim khác và ngoài sân, nghe loáng thoáng. Nghe thì loáng thoáng, nhưng hiểu thì đầy đủ... Những người ưỡn ngực, sáng mắt, tự hào lắng nghe. Những người rụt rè lúc đầu, rồi chợt tỉnh, từ từ ngước mặt lên. Những người lấm lét nhìn quanh không che giấu nổi sự xấu hổ nhưng qua vài phút như tìm được chỗ dựa, đứng thẳng người. “Phải xứng đáng với Cụ Hồ!”. Buổi lễ xoáy ý ấy vào mỗi chúng tôi và đó là cái lắng đọng đi để chúng tôi qua các phòng tra, các khám tối, thậm chí đến các trường bắn...</p>
+<figure><img data-base="assets/img/c3/anh3" alt="" data-z><figcaption>Giữa chốn lao tù tăm tối ngày 19/5/1949, các chiến sĩ cách mạng cùng tù nhân khám Ca-ti-na vẫn trang nghiêm hướng về phương Bắc, mừng thọ Cụ Hồ với tất cả lòng thành kính. (Ảnh AI)</figcaption></figure>
+<p>Tôi không nói sâu về cuộc trấn áp của giặc sau đó. Tôi chỉ muốn nhắc: cuộc trấn áp thất bại ngay khi nó bắt đầu. Bọn lính đã khiếp sợ người nằm trên thớt và dưới con dao của chúng. Khi lũ “mặt gạch” - lính đánh thuê Pháp lùa từ thuộc địa Châu Phi sang - rút lui, tên Tô-ma nói với anh Nhựt:</p>
+<p>- Các ông lạ lùng thật...</p>
+<p><em>Có lẽ Tô-ma chưa hiểu hết ngay lúc đó sự kiện này, nhưng y bắt đầu hiểu. Ai ở tù Ca-ti-na từ sau ngày 19.5.1949 đều biết thái độ gọi được là tốt của một tên chúa ngục. Bác đã cảm hóa đến cả những tên khó lòng cảm hóa nhất</em></p>
+<p><em>Có gì đâu: Bác ở trong lòng mọi người. Mừng sinh nhật Bác là mừng sinh nhật của đất nước và mừng sinh nhật của chính từng người chúng ta.</em></p>
+<p class="dt">5.1977</p></div>
+
+<section class="quiz">
+<h2>Câu hỏi tương tác</h2>
+<div class="qz" data-t="s" data-a="[1]">
+<p><b>Câu 1.</b> Sự kiện tổ chức lễ mừng sinh nhật Bác Hồ trong khám Ca-ti-na được kể lại trong văn bản diễn ra vào thời điểm nào? <small>(Chọn 1 đáp án)</small></p><label><input type="radio" name="q0" value="0"> A. Ngày 19/5/1947 (nhân dịp mừng thọ Bác 57 tuổi bên bờ kinh Dương Văn Dương).</label><label><input type="radio" name="q0" value="1"> B. Ngày 19/5/1949 (một năm trước khi Bác tròn 60 tuổi – thọ lục tuần).</label><label><input type="radio" name="q0" value="2"> C. Ngày 19/5/1950 (đúng dịp Bác Hồ tròn 60 tuổi).</label><label><input type="radio" name="q0" value="3"> D. Ngày 19/5/1945 (ngay trước khi Cách mạng tháng Tám thành công).</label></div>
+<div class="qz" data-t="m" data-a="[0, 1, 2]">
+<p><b>Câu 2.</b> Vào sáng ngày 19/5 tại khám Ca-ti-na, những hiện tượng lạ thường nào đã xảy ra khiến bọn chúa ngục vô cùng sửng sốt và phải báo động lục soát? <small>(Chọn nhiều đáp án)</small></p><label><input type="checkbox" name="q1" value="0"> A. Sân khám và cầu xí được lau chùi, quét dọn sạch bóng, không còn cảnh nhơ nhớp.</label><label><input type="checkbox" name="q1" value="1"> B. Tất cả tù nhân đều mặc quần áo chỉnh tề thay vì trần truồng như mọi ngày.</label><label><input type="checkbox" name="q1" value="2"> C. Số tù thường phạm giữ trật tự, xếp hàng nhận cơm trong yên tĩnh, không còn cảnh cướp giật.</label><label><input type="checkbox" name="q1" value="3"> D. Tù nhân đồng loạt tuyệt thực và hô vang khẩu hiệu phản đối chế độ nhà tù.</label><label><input type="checkbox" name="q1" value="4"> E. Tù nhân bí mật giấu vũ khí và truyền đơn cộng sản trong các xà lim.</label></div>
+<div class="qz" data-t="f" data-a="[0, 1, 0, 0]">
+<p><b>Câu 3.</b> Đọc kỹ các nhận định sau dựa trên văn bản và chọn Đúng hoặc Sai cho từng ý: <small>(Chọn Đúng hoặc Sai cho từng ý)</small></p>
+<div class="st"><span>A. Lễ mừng thọ Chủ tịch Hồ Chí Minh lần đầu tiên được tổ chức chính thức ở Nam Bộ diễn ra trên bờ kinh Dương Văn Dương giữa Đồng Tháp Mười nhân dịp Bác 57 tuổi.</span><label><input type="radio" name="q2_0" value="0"> Đúng</label><label><input type="radio" name="q2_0" value="1"> Sai</label></div>
+<div class="st"><span>B. Trước năm 1945, khám Ca-ti-na vốn đã là trung tâm mật thám lớn nhất toàn Đông Dương với 20 xà lim và sức chứa 800 tù nhân.</span><label><input type="radio" name="q2_1" value="0"> Đúng</label><label><input type="radio" name="q2_1" value="1"> Sai</label></div>
+<div class="st"><span>C. Trong buổi lễ tại khám Ca-ti-na, anh Thìn là người điều khiển lễ khai mạc, còn anh Nguyễn Ngọc Nhựt (con của giáo chủ đạo Cao Đài Nguyễn Ngọc Tương) là diễn giả chính.</span><label><input type="radio" name="q2_2" value="0"> Đúng</label><label><input type="radio" name="q2_2" value="1"> Sai</label></div>
+<div class="st"><span>D. Sau sự kiện ngày 19/5/1949, tên chúa ngục Tô-ma đã phần nào bị cảm hóa và thay đổi thái độ đối với tù nhân trong khám.</span><label><input type="radio" name="q2_3" value="0"> Đúng</label><label><input type="radio" name="q2_3" value="1"> Sai</label></div></div>
+<div class="qa"><button class="chk" disabled>Xem kết quả</button><button class="rst">Làm lại</button></div>
+<div class="res"></div></section></article></div>
+<button class="nv l" id="pv">‹</button><button class="nv r" id="nx">›</button>
+<div id="bot"><button class="m" id="pv2">‹</button>
+<div class="pr"><i id="pb"></i></div><span id="pt"></span><button class="m" id="nx2">›</button></div><button id="up" hidden>↑</button></div>
+
+<div id="tb" hidden><button class="c h0" data-c="0"></button><button class="c h1" data-c="1"></button><button class="c h2" data-c="2"></button><button class="c h3" data-c="3"></button><button class="dl" data-d="1">✕ Xóa</button><button class="nn">✎ Ghi chú</button><button class="lk">Tra nghĩa</button></div>
+<div id="dict" hidden></div>
+
+<div id="nb" hidden>
+<p class="nq" id="nq"></p><textarea id="nta" rows="3" placeholder="Nhập ghi chú…"></textarea>
+<div class="nr"><button class="pri sm" id="nsv">Lưu</button><button id="ndl">Xóa</button><button id="ncl">Đóng</button></div></div>
+<div id="lb" hidden></div>
+<div id="ts" hidden></div>
+<script src="js/app.js"></script></body></html>
