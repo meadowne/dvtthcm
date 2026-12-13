@@ -275,3 +275,25 @@ html.wmi #rd::before{opacity:1}html.wmi[data-theme=dark] #rd::before{opacity:.08
 #home .nav a.brand{margin:0;padding:0;border:0}
 #home .nav a.ni{margin:0;padding:0;border:1.5px solid #f0cf86}
 html:has(#home){scrollbar-gutter:stable}
+/* ===== liên kết ở thanh điều hướng, chân trang: không gạch chân, không đổi màu sau khi bấm ===== */
+#home #hn a,#home #hn a:visited{text-decoration:none;color:#f6e7b8}#home #hn a:hover{color:#fff;text-decoration:none}
+.ft a,.ft a:visited{color:#f3e3b8;text-decoration:none}.ft a:hover{color:#fff}
+
+/* ===== điện thoại, máy tính bảng dọc: trang chủ xếp 1 cột (đặt cuối file để không bị quy tắc 2 cột đè) ===== */
+@media(max-width:900px){
+  #intro.hero2{grid-template-columns:minmax(0,1fr);gap:28px;padding-left:20px;padding-right:20px}
+  .hr{align-self:center}
+  .badge{margin-left:auto;margin-right:auto}
+  .stars{justify-content:center;flex-wrap:wrap;margin-top:40px}
+}
+@media(max-width:480px){
+  #home .nav{padding:12px 16px}#home .brand{font-size:1.05em}
+  .mt{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+  .pg{padding-left:20px;padding-right:20px}
+  .card{padding:22px}.au2 .ph0{margin:0 auto}
+}
+
+/* sản phẩm của nhóm: 4 mục, máy tính 4 cột, máy tính bảng 2 cột, điện thoại 1 cột */
+.prods{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.prods{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.prods{grid-template-columns:1fr}}
