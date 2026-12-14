@@ -490,3 +490,7 @@ html:has(#home){scrollbar-gutter:stable}
 #rv .rk{display:none;padding:6px 0 4px;font-weight:700}
 #rv[data-s=thanks] .rs,#rv[data-s=thanks] .rb,#rv[data-s=thanks] .rt{display:none}#rv[data-s=thanks] .rk{display:block}
 @media(max-width:600px){#rv{left:10px;right:10px;width:auto;bottom:52px}}
+
+/* chữ "Bác!" đầu đoạn: in đậm, màu đỏ */
+b.bk{color:#8f1a2a;font-weight:800}
+[data-theme=dark] b.bk{color:#e0707e}
