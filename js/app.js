@@ -7,6 +7,8 @@ const T=[["Trang trách nhiệm", "Lời nói đầu", "Thừa kế một chí l
 const PIDS=['trang-trach-nhiem','loi-gioi-thieu'],AV=[...Array(34).keys()],SP=[33],START=0;
 /* ===== CHAT AI: điền địa chỉ máy chủ của bạn (POST JSON {messages:[{role,content}],context} → trả về {reply}). Để trống = chạy giao diện thử, chưa trả lời thật ===== */
 const AI_URL='';
+/* ===== ĐÁNH GIÁ SÁCH: để trống = chỉ lưu trên máy người đọc (localStorage 'hcm_ratings'). Điền địa chỉ (vd. Google Apps Script) để nhận kết quả về cho bạn ===== */
+const RATE_URL='';
 const L=[];T.forEach((g,gi)=>g.forEach(t=>L.push({t,g:gi})));
 const fn=i=>(i<2?PIDS[i]:'c'+(i-1))+'.html',ix=p=>PIDS.includes(p)?PIDS.indexOf(p):+p.slice(1)+1;
 const kicker=i=>i<2?'PHẦN MỞ ĐẦU':SP.includes(i)?'CHƯƠNG ĐẶC BIỆT':'CHƯƠNG '+(i-1),lab=i=>i<2?L[i].t:SP.includes(i)?'Chương đặc biệt · '+L[i].t:'Chương '+(i-1)+' · '+L[i].t,pad=n=>String(n).padStart(2,'0');
@@ -82,6 +84,31 @@ aiAdd('b','Xin chào! Mình là trợ lý AI. Bạn cần hỏi gì về nội d
 fab.onclick=()=>aib.hidden?aiOpen():aiClose();$('#axc').onclick=aiClose;$('#asd').onclick=aiSend;
 $('#ain').onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();aiSend()}};
 $('#ain').oninput=e=>{const t=e.target;t.style.height='auto';t.style.height=Math.min(t.scrollHeight,110)+'px'};
+
+/* --- khung đánh giá sách (hiện nhỏ góc dưới trái) --- */
+const RV_TAGS={hi:['Nội dung hay','Giao diện đẹp','Dễ đọc','Câu hỏi thú vị','Nhạc nền hay'],mid:['Nội dung dài','Chưa đủ hình ảnh','Thao tác chưa tiện','Giao diện bình thường'],lo:['Khó đọc','Giao diện chưa đẹp','Bị lỗi / chậm','Nội dung chưa rõ']};
+let rvPage=0,rvExit=0,rvStar=0;const rvTags=new Set();
+const rvG=k=>{try{return+sessionStorage.getItem('hcm_rv'+k)||0}catch(e){return 0}},rvS=(k,v)=>{try{sessionStorage.setItem('hcm_rv'+k,v)}catch(e){}};
+const rv=document.createElement('div');rv.id='rv';rv.hidden=true;rv.dataset.s='ask';rv.setAttribute('role','dialog');rv.setAttribute('aria-label','Đánh giá cuốn sách');
+const STAR='<svg viewBox="0 0 24 24" width="34" height="34"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></svg>';
+rv.innerHTML='<button class="rx" aria-label="Đóng">'+ic('<path d="M6 6l12 12M18 6 6 18"/>')+'</button><div class="ri">'+ic('<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20"/>')+'</div><h4 class="rt">Bạn thấy cuốn sách này thế nào?</h4><div class="rs">'+[1,2,3,4,5].map(n=>'<button data-n="'+n+'" aria-label="'+n+' sao">'+STAR+'</button>').join('')+'</div><div class="rb" hidden><p class="rq"></p><div class="rc"></div><textarea rows="2" maxlength="300" placeholder="Bạn có lời khen hay đề xuất gì không?"></textarea><button class="rg">Gửi</button></div><div class="rk"></div>';
+document.body.appendChild(rv);
+function rvPaint(n){$$('#rv .rs button').forEach((b,i)=>b.classList.toggle('on',i<n))}
+function rvPick(n){rvStar=n;rvPaint(n);rvTags.clear();$('#rv .rq').textContent=n>=4?'Tuyệt quá! Bạn ấn tượng về điều gì?':n==3?'Cảm ơn bạn! Điều gì có thể tốt hơn?':'Rất tiếc! Có vấn đề gì không?';$('#rv .rc').innerHTML=RV_TAGS[n>=4?'hi':n==3?'mid':'lo'].map(t=>'<button>'+t+'</button>').join('');$('#rv .rb').hidden=false}
+function rvShow(){if(ld('rated',0)||!rv.hidden||!aib.hidden)return false;rvPage++;rvS('n',rvG('n')+1);rvStar=0;rvTags.clear();rvPaint(0);$('#rv .rb').hidden=true;$('#rv textarea').value='';rv.dataset.s='ask';rv.hidden=false;return true}
+function rvHide(){rv.hidden=true}
+function rvSend(){const d={stars:rvStar,tags:[...rvTags],note:$('#rv textarea').value.trim(),chapter:lab(cur),ts:Date.now()},L=ld('ratings',[]);L.push(d);sv('ratings',L);sv('rated',1);
+ if(RATE_URL){try{fetch(RATE_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(d)})}catch(e){}}
+ $('#rv .rk').textContent='★ '+rvStar+'/5 · Cảm ơn bạn đã đánh giá!';rv.dataset.s='thanks';setTimeout(rvHide,2600)}
+rv.onclick=e=>{const b=e.target.closest('button');if(!b)return;const p=b.parentNode;
+ if(b.classList.contains('rx'))rvHide();else if(p.classList.contains('rs'))rvPick(+b.dataset.n);
+ else if(p.classList.contains('rc')){b.classList.toggle('on');const t=b.textContent;rvTags.has(t)?rvTags.delete(t):rvTags.add(t)}
+ else if(b.classList.contains('rg'))rvSend()};
+/* thời điểm hiện: (1) đọc đủ 45 giây (cộng dồn qua các chương) hoặc đã cuộn ≥40% · (2) bấm "Xem kết quả" ở câu hỏi · (3) bấm Trang chủ khi chưa đánh giá · (4) đọc tới cuối chương · (5) thêm ?rate trên đường dẫn để mở ngay (kiểm tra) */
+setInterval(()=>{if(document.visibilityState!='visible'||ld('rated',0))return;const t=rvG('t')+1;rvS('t',t);const p=getp();
+ if(rvG('n')==0&&(t>=45||(p>=.4&&t>=15)))rvShow();else if(p>=.9&&t>=15&&!rvPage&&rvG('n')<3)rvShow()},1000);
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&/Xem kết quả/.test(b.textContent)&&!b.disabled&&rvG('n')<3)setTimeout(rvShow,1600)});
+if(/[?&]rate\b/.test(location.search))setTimeout(()=>{sv('rated',0);rvShow()},800);
 
 /* --- giao diện --- */
 function ap(){const r=document.documentElement;r.dataset.theme=C.th;r.style.setProperty('--fs',C.fs+'px');r.style.setProperty('--lh',C.lh);r.style.setProperty('--ff',C.ff);r.style.setProperty('--tc',C.tc||'var(--tx)');C.tc?r.style.setProperty('--tcc',C.tc):r.style.removeProperty('--tcc');r.classList.toggle('cols',!!C.cols);
@@ -233,9 +260,9 @@ function music(k){mn.forEach(n=>{try{n.stop()}catch(e){}});mn=[];clearInterval(m
 /* --- bảng điều khiển: tự đóng khi bấm ra ngoài --- */
 function tg(id,btn){PN.concat('#sb').forEach(x=>{if(x!=id)$(x).hidden=true});const p=$(id);p.hidden=!p.hidden;if(id=='#ms'&&!p.hidden){const r=btn.getBoundingClientRect(),w=p.offsetWidth,x=Math.min(Math.max(8,r.left+r.width/2-w/2),innerWidth-w-8);p.style.left=x+'px';p.style.top=r.bottom+12+'px';p.style.setProperty('--ax',r.left+r.width/2-x+'px')}}
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('#ps,#ms,#ls,#bar,#tb,#nb'))PN.forEach(x=>$(x).hidden=true)});
-addEventListener('keydown',e=>{if(e.key=='Escape'){PN.forEach(x=>$(x).hidden=true);$('#nb').hidden=true;$('#dict').hidden=true;aiClose()}});
+addEventListener('keydown',e=>{if(e.key=='Escape'){PN.forEach(x=>$(x).hidden=true);$('#nb').hidden=true;$('#dict').hidden=true;aiClose();rvHide()}});
 $$('#bar button').forEach(b=>{b.addEventListener('click',()=>b.classList.add('nt'));b.addEventListener('mouseleave',()=>b.classList.remove('nt'));b.addEventListener('blur',()=>b.classList.remove('nt'))});
-$('#bh').onclick=()=>{location.href='index.html'};$('#bt').onclick=()=>{lsr();tg('#ls')};$('#bg').onclick=()=>tg('#ps');$('#bm').onclick=e=>tg('#ms',e.currentTarget);$('#bs').onclick=()=>{tg('#sb');$('#sq').focus()};$('#bk').onclick=addbm;
+$('#bh').onclick=()=>{if(!ld('rated',0)&&!rvExit&&rvShow()){rvExit=1;return}location.href='index.html'};$('#bt').onclick=()=>{lsr();tg('#ls')};$('#bg').onclick=()=>tg('#ps');$('#bm').onclick=e=>tg('#ms',e.currentTarget);$('#bs').onclick=()=>{tg('#sb');$('#sq').focus()};$('#bk').onclick=addbm;
 $('#bf').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
 $('#ms').onclick=e=>{const b=e.target.closest('button');if(b)music(+b.dataset.m)};$('#mvol').oninput=e=>{C.vol=+e.target.value;sv('c2',C);if(mg)mg.gain.value=C.vol*.025};$('#mvol').value=C.vol;
 $('#ps').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
@@ -246,11 +273,11 @@ $('#ff').onchange=e=>{C.ff=e.target.value;ap()};$('#tcol').oninput=e=>{C.tc=e.ta
 $('#aub').onclick=()=>auto(!at);
 $('#sq').oninput=srch;$('#sq').onkeydown=e=>{if(e.key=='Enter'&&Nn){M=(M+(e.shiftKey?Nn-1:1))%Nn;fo()}if(e.key=='Escape')$('#sx').click()};$('#sz').onclick=()=>{if(Nn){M=(M+1)%Nn;fo()}};$('#sa').onclick=()=>{if(Nn){M=(M+Nn-1)%Nn;fo()}};$('#sx').onclick=()=>{$('#sb').hidden=true;$('#sq').value='';srch()};
 $('#pv').onclick=$('#pv2').onclick=()=>C.cols?flip(-1):go(cur-1);$('#nx').onclick=$('#nx2').onclick=()=>C.cols?flip(1):go(cur+1);if(!$('#dn')){const d=document.createElement('button');d.id='dn';d.title='Xuống cuối trang';d.textContent='↓';$('#up').after(d)}$('#up').hidden=false;$('#dn').hidden=false;$('#up').title='Lên đầu trang';$('#up').onclick=()=>C.cols?bk.scrollTo({left:0,behavior:'smooth'}):scrollTo({top:0,behavior:'smooth'});$('#dn').onclick=()=>C.cols?bk.scrollTo({left:bk.scrollWidth,behavior:'smooth'}):scrollTo({top:document.documentElement.scrollHeight,behavior:'smooth'});
-['wheel','touchstart','keydown'].forEach(e=>addEventListener(e,x=>{if(at&&!(x.target.closest&&x.target.closest('#bar,#ps,#aib,#ai')))auto(0)},{passive:true}));
+['wheel','touchstart','keydown'].forEach(e=>addEventListener(e,x=>{if(at&&!(x.target.closest&&x.target.closest('#bar,#ps,#aib,#ai,#rv')))auto(0)},{passive:true}));
 addEventListener('scroll',upd);bk.addEventListener('scroll',upd);addEventListener('resize',()=>{clearTimeout(fcT);fcT=setTimeout(()=>{fillcols();if(C.cols){const s=stp();bk.scrollLeft=Math.round(bk.scrollLeft/s)*s;upd()}},120)});addEventListener('load',fillcols);
 bk.addEventListener('touchstart',e=>{tx0=e.touches[0].clientX},{passive:true});bk.addEventListener('touchend',e=>{if(!C.cols||tx0==null)return;const d=e.changedTouches[0].clientX-tx0;tx0=null;if(Math.abs(d)>60&&getSelection().isCollapsed)flip(d<0?1:-1)});
 addEventListener('keydown',e=>{if(!C.cols||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key=='ArrowRight'||e.key=='PageDown'){e.preventDefault();flip(1)}if(e.key=='ArrowLeft'||e.key=='PageUp'){e.preventDefault();flip(-1)}});
-addEventListener('wheel',e=>{if(!C.cols||wl||e.target.closest('#ps,#ls,#dict,#aib,#lb,#nb'))return;wl=1;setTimeout(()=>wl=0,600);flip(e.deltaY+e.deltaX>0?1:-1)},{passive:true});
+addEventListener('wheel',e=>{if(!C.cols||wl||e.target.closest('#ps,#ls,#dict,#aib,#rv,#lb,#nb'))return;wl=1;setTimeout(()=>wl=0,600);flip(e.deltaY+e.deltaX>0?1:-1)},{passive:true});
 /* --- báo nút đang bấm / bảng đang mở --- */
 ['#ps:#bg','#ms:#bm','#ls:#bt','#sb:#bs'].forEach(x=>{const[pn,bt]=x.split(':'),f=()=>$(bt).classList.toggle('open',!$(pn).hidden);new MutationObserver(f).observe($(pn),{attributes:true,attributeFilter:['hidden']});f()});
 document.addEventListener('pointerdown',e=>{const b=e.target.closest('#bar button,#ps button');if(!b)return;b.classList.add('hit');clearTimeout(b._h);b._h=setTimeout(()=>b.classList.remove('hit'),350)});

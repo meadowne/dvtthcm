@@ -467,3 +467,26 @@ html:has(#home){scrollbar-gutter:stable}
 #ain:focus{border-color:#8f1a2a;box-shadow:0 0 0 3px #8f1a2a26}
 #asd{flex:none;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:linear-gradient(135deg,#8f1a2a,#b3402f);color:#fff;display:inline-flex;align-items:center;justify-content:center}#asd:hover{background:linear-gradient(135deg,#a0202f,#c4503c);color:#fff}#asd svg{width:19px;height:19px}
 @media(max-width:600px){#aib{right:10px;bottom:52px;width:calc(100vw - 20px)}}
+
+/* ===== khung đánh giá sách ===== */
+#rv{position:fixed;z-index:36;left:14px;bottom:56px;width:340px;max-width:calc(100vw - 20px);max-height:calc(100vh - 110px);overflow-y:auto;padding:20px 20px 18px;text-align:center;background:var(--ui);color:var(--tx);border:1px solid #e4d6b0;border-radius:20px;box-shadow:0 18px 50px #0004;animation:rvin .35s ease both}
+[data-theme=dark] #rv{border-color:#4a3c34}
+@keyframes rvin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#rv{animation:none}}
+#rv .rx{position:absolute;top:10px;right:10px;width:30px;height:30px;padding:0;border:0;border-radius:50%;background:transparent;display:inline-flex;align-items:center;justify-content:center}#rv .rx svg{width:18px;height:18px}
+#rv .ri{width:52px;height:52px;margin:0 auto 12px;border-radius:50%;background:linear-gradient(135deg,#8f1a2a,#b3402f);color:#f3e3b8;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px #0003}#rv .ri svg{width:24px;height:24px}
+#rv .rt{margin:0 0 10px;font:800 1.08rem 'Playfair Display',serif;line-height:1.35}
+#rv .rs{display:flex;justify-content:center;gap:2px}
+#rv .rs button{width:44px;height:44px;padding:0;border:0;background:transparent;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s}
+#rv .rs button:hover{transform:scale(1.15)}
+#rv .rs svg{fill:#d9d2c3;stroke:none}#rv .rs button.on svg{fill:#f5b800}
+#rv .rq{margin:10px 0;font-weight:700;font-size:.98rem}
+#rv .rc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:12px}
+#rv .rc button{padding:7px 13px;font-size:.84rem;border:1.5px solid var(--ln);border-radius:999px;background:transparent;color:var(--tx)}
+#rv .rc button.on{background:#8f1a2a;border-color:#8f1a2a;color:#fff}
+#rv textarea{width:100%;box-sizing:border-box;resize:none;padding:10px 12px;font:inherit;font-size:16px;border:1.5px solid var(--ln);border-radius:14px;background:var(--pg);color:var(--tx);outline:0}
+#rv textarea:focus{border-color:#8f1a2a;box-shadow:0 0 0 3px #8f1a2a26}
+#rv .rg{width:100%;margin-top:12px;padding:12px;font-weight:700;font-size:1rem;border:0;border-radius:999px;background:linear-gradient(135deg,#8f1a2a,#b3402f);color:#fff}#rv .rg:hover{background:linear-gradient(135deg,#a0202f,#c4503c);color:#fff}
+#rv .rk{display:none;padding:6px 0 4px;font-weight:700}
+#rv[data-s=thanks] .rs,#rv[data-s=thanks] .rb,#rv[data-s=thanks] .rt{display:none}#rv[data-s=thanks] .rk{display:block}
+@media(max-width:600px){#rv{left:10px;right:10px;width:auto;bottom:52px}}
