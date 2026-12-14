@@ -110,6 +110,22 @@ setInterval(()=>{if(document.visibilityState!='visible'||ld('rated',0))return;co
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&/Xem kết quả/.test(b.textContent)&&!b.disabled&&rvG('n')<3)setTimeout(rvShow,1600)});
 if(/[?&]rate\b/.test(location.search))setTimeout(()=>{sv('rated',0);rvShow()},800);
 
+/* --- bản đồ hotspot (.hsw): rê chuột hoặc chạm vào điểm số để xem nội dung --- */
+(()=>{let tip=null,cur=null,pinned=false;
+  function hide(){if(tip)tip.hidden=true;if(cur)cur.classList.remove('on');cur=null;pinned=false}
+ function show(p,pin){const w=p.closest('.hsw');if(!tip||tip.parentNode!==w){if(tip)tip.remove();tip=document.createElement('div');tip.className='hst';tip.setAttribute('role','tooltip');w.appendChild(tip)}
+  $$('.hp.on',w).forEach(b=>b.classList.remove('on'));cur=p;pinned=pin;p.classList.add('on');
+  const h=document.createElement('b'),s=document.createElement('small'),d=document.createElement('p');h.textContent=p.textContent+' · '+p.dataset.t;s.textContent=p.dataset.s;d.textContent=p.dataset.d;tip.textContent='';tip.append(h,s,d);
+  tip.hidden=false;const WW=w.clientWidth,HH=w.clientHeight,tw=Math.min(280,WW-16);tip.style.width=tw+'px';
+  const th=tip.offsetHeight,x=Math.max(8,Math.min(p.offsetLeft-tw/2,WW-tw-8)),y=p.offsetTop+22+th+8<=HH?p.offsetTop+22:p.offsetTop-22-th;tip.style.left=x+'px';tip.style.top=Math.max(8,y)+'px';
+  }
+ document.addEventListener('pointerover',e=>{const p=e.target.closest&&e.target.closest('.hp');if(p&&e.pointerType=='mouse'&&!pinned&&p!==cur)show(p,false)});
+ document.addEventListener('pointerout',e=>{const p=e.target.closest&&e.target.closest('.hp');if(p&&e.pointerType=='mouse'&&!pinned&&!(e.relatedTarget&&e.relatedTarget.closest&&e.relatedTarget.closest('.hp')))hide()});
+ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest('.hp');if(p){if(cur===p&&pinned)hide();else show(p,true)}else if(cur)hide()});
+ document.addEventListener('keydown',e=>{if(e.key=='Escape')hide()});
+ addEventListener('resize',()=>{if(cur)show(cur,pinned)});
+})();
+
 /* --- giao diện --- */
 function ap(){const r=document.documentElement;r.dataset.theme=C.th;r.style.setProperty('--fs',C.fs+'px');r.style.setProperty('--lh',C.lh);r.style.setProperty('--ff',C.ff);r.style.setProperty('--tc',C.tc||'var(--tx)');C.tc?r.style.setProperty('--tcc',C.tc):r.style.removeProperty('--tcc');r.classList.toggle('cols',!!C.cols);
  $('#ff').value=C.ff;$('#sp2').value=C.sp;$('#tcol').value=C.tc||({light:'#3b2a20',dark:'#e6dccb',sepia:'#4a3426'})[C.th];$('#vf').textContent=C.fs+'px';$('#vl').textContent=C.lh;
