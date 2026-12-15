@@ -1,0 +1,118 @@
+{
+ "_ghi_chu": "Danh sách ngôn ngữ – sinh bởi cong-cu/tao_locales.py. Mỗi mã có tệp <mã>.json cùng thư mục (trừ vi).",
+ "ngon_ngu": [
+  {
+   "ma": "vi",
+   "ten": "Tiếng Việt",
+   "vi": "Tiếng Việt",
+   "en": "Vietnamese",
+   "dir": "ltr"
+  },
+  {
+   "ma": "en",
+   "ten": "English",
+   "vi": "Tiếng Anh",
+   "en": "English",
+   "dir": "ltr"
+  },
+  {
+   "ma": "zh-CN",
+   "ten": "简体中文",
+   "vi": "Tiếng Trung giản thể",
+   "en": "Chinese (Simplified)",
+   "dir": "ltr"
+  },
+  {
+   "ma": "zh-TW",
+   "ten": "繁體中文",
+   "vi": "Tiếng Trung phồn thể",
+   "en": "Chinese (Traditional)",
+   "dir": "ltr"
+  },
+  {
+   "ma": "ja",
+   "ten": "日本語",
+   "vi": "Tiếng Nhật",
+   "en": "Japanese",
+   "dir": "ltr"
+  },
+  {
+   "ma": "ko",
+   "ten": "한국어",
+   "vi": "Tiếng Hàn",
+   "en": "Korean",
+   "dir": "ltr"
+  },
+  {
+   "ma": "fr",
+   "ten": "Français",
+   "vi": "Tiếng Pháp",
+   "en": "French",
+   "dir": "ltr"
+  },
+  {
+   "ma": "de",
+   "ten": "Deutsch",
+   "vi": "Tiếng Đức",
+   "en": "German",
+   "dir": "ltr"
+  },
+  {
+   "ma": "es",
+   "ten": "Español",
+   "vi": "Tiếng Tây Ban Nha",
+   "en": "Spanish",
+   "dir": "ltr"
+  },
+  {
+   "ma": "ru",
+   "ten": "Русский",
+   "vi": "Tiếng Nga",
+   "en": "Russian",
+   "dir": "ltr"
+  },
+  {
+   "ma": "th",
+   "ten": "ภาษาไทย",
+   "vi": "Tiếng Thái",
+   "en": "Thai",
+   "dir": "ltr"
+  },
+  {
+   "ma": "id",
+   "ten": "Bahasa Indonesia",
+   "vi": "Tiếng Indonesia",
+   "en": "Indonesian",
+   "dir": "ltr"
+  },
+  {
+   "ma": "ms",
+   "ten": "Bahasa Melayu",
+   "vi": "Tiếng Mã Lai",
+   "en": "Malay",
+   "dir": "ltr"
+  },
+  {
+   "ma": "pt",
+   "ten": "Português",
+   "vi": "Tiếng Bồ Đào Nha",
+   "en": "Portuguese",
+   "dir": "ltr"
+  },
+  {
+   "ma": "ar",
+   "ten": "العربية",
+   "vi": "Tiếng Ả Rập",
+   "en": "Arabic",
+   "dir": "rtl"
+  },
+  {
+   "ma": "hi",
+   "ten": "हिन्दी",
+   "vi": "Tiếng Hindi",
+   "en": "Hindi",
+   "dir": "ltr"
+  }
+ ],
+ "so_chuoi": 220
+}

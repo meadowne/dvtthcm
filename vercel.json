@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "api/chat.js": { "maxDuration": 30 },
+    "api/dich.js": { "maxDuration": 30 }
+  }
+}

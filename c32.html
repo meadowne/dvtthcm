@@ -11,6 +11,7 @@
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Lora:ital@0;1&family=Be+Vietnam+Pro:wght@400;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="chatbox.css">
 </head>
 
 <body data-page="c32" data-i="33">
@@ -23,7 +24,7 @@
                     fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M4 6h16M4 12h10M4 18h16" />
                 </svg></button>
-            <div class="ttl"><b>Đến với tư tưởng Hồ Chí Minh</b><small>Trần Bạch Đằng</small></div><span
+            <div class="ttl" translate="no"><b>Đến với tư tưởng Hồ Chí Minh</b><small>Trần Bạch Đằng</small></div><span
                 class="fx"><button id="bm" data-tip="Nhạc nền"><svg viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M9 18V5l12-2v13" />
@@ -120,7 +121,7 @@
                     <p>Cách chơi: bấm vào một ô (hoặc bấm vào câu hỏi) rồi gõ chữ cái. Ô chữ tự động viết hoa và không cần gõ dấu; các chữ trong một đáp án được viết liền nhau, vạch đỏ giữa hai ô là chỗ ngăn cách giữa các từ. Hàng nào đúng sẽ chuyển sang màu xanh.</p>
                     <p>Khi giải được tất cả các hàng, cột dọc sẽ tự động in đậm, đổi màu và hiện ra từ khóa. Chúc bạn chơi vui!</p>
                 </div>
-                <section class="cw" id="cw" aria-label="Ô chữ"></section>
+                <section class="cw" id="cw" data-i18n-ltr aria-label="Ô chữ"></section>
                 <script type="application/json" id="cwd">
 {
  "phrase": "HỒ CHÍ MINH",
@@ -192,6 +193,8 @@
     <div id="lb" hidden></div>
     <div id="ts" hidden></div>
     <script src="js/app.js"></script>
+    <script src="chatbox.js" defer></script>
+    <script src="i18n-nap.js" defer></script>
 </body>
 
 </html>

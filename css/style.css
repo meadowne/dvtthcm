@@ -573,3 +573,38 @@ b.bk{color:#8f1a2a;font-weight:800}
 .prods{grid-template-columns:repeat(3,1fr)}
 @media(max-width:900px){.prods{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.prods{grid-template-columns:1fr}}
+
+/* ===== LẬT TRANG 3D (chế độ sách lật) – lớp phủ .flp do app.js tạo khi lật, lật xong tự gỡ ===== */
+.flp{position:absolute;inset:0;z-index:5;perspective:2600px;pointer-events:none;border-radius:inherit}
+.flp .fl-nen,.flp .fl-la,.flp .fl-bong{position:absolute;top:0;height:100%}
+.flp .fl-nen,.flp .fl-f,.flp .fl-b{overflow:hidden;background-color:var(--pg);isolation:isolate}
+.flp .fl-bong{z-index:1}.flp .fl-nen{z-index:2}.flp .fl-la{z-index:3}
+.flp .fl-la{transform-style:preserve-3d;will-change:transform}
+.flp .fl-f,.flp .fl-b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flp .fl-b{transform:rotateY(180deg)}
+.flp .fl-bong{pointer-events:none;opacity:0}
+.flp .fl-sh{position:absolute;inset:0;opacity:0;pointer-events:none}
+/* nếp gáy sách: trang phải tối dần về mép trái, trang trái tối dần về mép phải */
+.flp .fl-ph{background-image:linear-gradient(90deg,#00000012,#0000 12%)}
+.flp .fl-tr{background-image:linear-gradient(270deg,#00000012,#0000 12%)}
+.flp .fl-ph .fl-sh{background:linear-gradient(90deg,#0000008c,#00000026 45%,#00000014)}
+.flp .fl-tr .fl-sh{background:linear-gradient(270deg,#0000008c,#00000026 45%,#00000014)}
+.flp .fl-mot .fl-sh{background:linear-gradient(90deg,#00000059,#00000014)}
+.flp .fl-la .fl-f,.flp .fl-la .fl-b{box-shadow:inset 0 0 0 1px #0000000a}
+/* tiếng Ả Rập: giữ thứ tự cột trái → phải để lật trang đúng, chữ vẫn phải → trái */
+html.i18n-rtl.cols #book{direction:ltr}
+html.i18n-rtl.cols #book>*{direction:rtl}
+
+/* ===== nút ngôn ngữ trên thanh điều hướng trang chủ / Về chúng tôi (dùng chung kiểu .ni) ===== */
+button.ni{background:transparent;cursor:pointer;padding:0;font:inherit}
+/* tooltip lấy theo aria-label (được dịch khi đổi ngôn ngữ) */
+#bar button[data-tip][aria-label]:hover::after,.ni[data-tip][aria-label]:hover::after{content:attr(aria-label)}
+
+/* ===== CHATBOX AI trên trang đọc: nút nằm đúng chỗ nút chat cũ (trên nút ↑ ↓), khung mở phía trên thanh tiến độ ===== */
+body[data-i] .cb-fab{right:14px;bottom:152px;width:42px;height:42px;box-shadow:0 4px 14px #0003}
+body[data-i] .cb-fab svg{width:20px;height:20px}
+body[data-i] .chatbox{right:14px;bottom:56px;height:min(540px,calc(100dvh - 130px))}
+@media(max-width:640px){body[data-i] .cb-fab{right:14px;bottom:152px}body[data-i] .chatbox{left:10px;right:10px;bottom:46px;height:min(560px,calc(100dvh - 120px))}}
+/* nút chat đỏ cùng tông web (mọi trang) */
+body .cb-fab{background:linear-gradient(135deg,#8f1a2a,#b3402f);color:#fff;border:1.5px solid #f0cf86}
+body .cb-fab:focus-visible{outline-color:#c9a24a}

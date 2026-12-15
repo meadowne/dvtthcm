@@ -1,0 +1,62 @@
+/* ĐA NGÔN NGỮ – bảng chọn ngôn ngữ (.lang-pop), thanh báo bản dịch (.i18n-bar), mã ngôn ngữ trên nút, chiều phải → trái.
+   Nạp cùng i18n.js (i18n-nap.js tự nạp). Đổi màu: sửa các biến --i18n-… dưới đây. */
+:root{--i18n-nen:#2a0d12;--i18n-thanh:#531018;--i18n-nhan:#e2bd62;--i18n-tren-nhan:#3a0a12;--i18n-mo:#d9c3a5;--i18n-canh:#ffd88a;--i18n-z:210}
+.i18n-ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* nút ngôn ngữ: mã nhỏ ở góc khi không phải tiếng Việt */
+[data-lang]{position:relative}
+[data-lang] .langcode{position:absolute;right:-6px;bottom:-4px;min-width:18px;height:16px;padding:0 4px;border-radius:99px;background:var(--i18n-nhan);color:var(--i18n-tren-nhan);font:800 .56rem/16px sans-serif;text-align:center;letter-spacing:.02em}
+[data-lang] .langcode:empty{display:none}
+
+/* ---------------------------------------------------------------- bảng chọn ngôn ngữ */
+.lang-pop{box-sizing:border-box;position:fixed;z-index:var(--i18n-z);top:70px;right:12px;width:min(380px,calc(100vw - 24px));max-height:min(560px,calc(100dvh - 110px));display:flex;flex-direction:column;background:var(--i18n-nen);color:#fff;border:1px solid #ffffff1f;border-radius:20px;box-shadow:0 30px 70px #000a;overflow:hidden;animation:langin .18s ease-out;font-family:inherit}
+@keyframes langin{from{opacity:0;translate:0 -8px}}
+.lang-head{display:flex;align-items:center;gap:10px;padding:14px 12px 10px 16px}
+.lang-head .i18n-ic{color:var(--i18n-nhan)}
+.lang-head b{font-size:1rem}
+.lang-head span{margin-inline-start:auto;font-size:.76rem;color:var(--i18n-mo)}
+.lang-x{width:32px;height:32px;border:0;border-radius:50%;display:grid;place-items:center;color:#f0dcb4;background:#ffffff12;cursor:pointer;flex:none}
+.lang-x .i18n-ic{width:16px;height:16px}
+.lang-x:hover{background:var(--i18n-nhan);color:var(--i18n-tren-nhan)}
+.lang-q{margin:0 14px 10px;border:1px solid #ffffff2b;border-radius:99px;background:#ffffff0d;color:#fff;font-weight:500;font-size:.9rem;font-family:inherit;padding:10px 16px;outline:0}
+.lang-q::placeholder{color:var(--i18n-mo)}
+.lang-q:focus{border-color:var(--i18n-nhan)}
+.lang-list{list-style:none;margin:0;overflow-y:auto;overscroll-behavior:contain;padding:0 8px 8px;display:grid;gap:4px;scrollbar-width:thin}
+.lang-list li{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:14px;cursor:pointer;background:#ffffff08;outline:0;transition:background .15s}
+.lang-list li:hover,.lang-list li:focus-visible{background:#ffffff17}
+.lang-list li:focus-visible{box-shadow:inset 0 0 0 2px var(--i18n-nhan)}
+.lang-list li[aria-selected="true"]{background:#e2bd621f;box-shadow:inset 3px 0 0 var(--i18n-nhan)}
+.lang-list li[hidden]{display:none}
+.lang-code{width:42px;height:34px;flex:none;border-radius:10px;background:#fff;color:var(--i18n-nen);display:grid;place-items:center;font:800 .64rem sans-serif;letter-spacing:.02em;direction:ltr}
+.lang-name{display:grid;min-width:0;flex:1}
+.lang-name b{font-size:.95rem;font-weight:700}
+.lang-name small{font-size:.76rem;color:var(--i18n-mo)}
+.lang-ok{color:var(--i18n-nhan);stroke-width:2.6}
+.lang-note{margin:0;font-size:.72rem;color:var(--i18n-mo);line-height:1.5;padding:10px 16px 14px;border-top:1px solid #ffffff14}
+@media(max-width:640px){
+  .lang-pop{left:0;right:0;bottom:0;top:auto !important;width:100%;max-height:82dvh;border-radius:22px 22px 0 0;animation:langup .22s ease-out}
+  @keyframes langup{from{translate:0 40px;opacity:0}}
+}
+@media(prefers-reduced-motion:reduce){.lang-pop{animation:none}}
+
+/* ---------------------------------------------------------------- thanh báo bản dịch (ngay dưới đầu trang) */
+.i18n-bar{background:var(--i18n-thanh);color:#f0dcb4;border-bottom:1px solid #ffffff14;font-size:.8rem}
+.i18n-bar-in{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:8px 16px;max-width:1200px;margin:0 auto}
+.i18n-bar .i18n-ic{width:16px;height:16px;color:var(--i18n-nhan)}
+.i18n-bar b{color:#fff}
+.i18n-dang{display:inline-flex;align-items:center;gap:6px;color:var(--i18n-nhan)}
+.i18n-dang i{width:10px;height:10px;border-radius:50%;border:2px solid var(--i18n-nhan);border-right-color:transparent;animation:i18nquay .8s linear infinite}
+@keyframes i18nquay{to{rotate:360deg}}
+.i18n-loi,.i18n-luat{color:var(--i18n-canh)}
+.i18n-luat{font-weight:600}
+.i18n-goc{margin-inline-start:auto;border:1px solid #ffffff33;border-radius:99px;padding:4px 12px;color:#fff;font-weight:600;font-size:.76rem;font-family:inherit;background:#ffffff0d;cursor:pointer}
+.i18n-goc:hover{background:var(--i18n-nhan);border-color:var(--i18n-nhan);color:var(--i18n-tren-nhan)}
+@media(prefers-reduced-motion:reduce){.i18n-dang i{animation:none}}
+
+/* ---------------------------------------------------------------- tiếng Ả Rập: phải → trái */
+html.i18n-rtl body{text-align:right}
+html.i18n-rtl ul,html.i18n-rtl ol{padding-right:1.3em;padding-left:0}
+/* khối cần giữ trái → phải (bản đồ, băng chuyền, trò chơi canvas, số liệu, dòng thời gian…): gắn data-i18n-ltr */
+html.i18n-rtl [data-i18n-ltr],html.i18n-rtl canvas,html.i18n-rtl kbd,html.i18n-rtl time{direction:ltr}
+html.i18n-rtl .lang-list li[aria-selected="true"]{box-shadow:inset -3px 0 0 var(--i18n-nhan)}
+html.i18n-rtl [data-lang] .langcode{right:auto;left:-6px}

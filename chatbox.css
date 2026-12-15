@@ -1,0 +1,63 @@
+/* CHATBOX AI – giao diện. Đổi màu cho hợp web mới: chỉ sửa các biến --cb-… ngay dưới đây. */
+:root{
+  --cb-nen:#2a0d12;        /* nền khung chat (đỏ sẫm theo thanh tiêu đề của web) */
+  --cb-dau:#7d1424;        /* nền đầu khung */
+  --cb-nhan:#e2bd62;       /* màu nhấn: nút, tin nhắn của người dùng, liên kết (vàng đồng) */
+  --cb-tren-nhan:#3a0a12;  /* chữ đặt trên màu nhấn */
+  --cb-chu:#fff;
+  --cb-mo:#d9c3a5;         /* chữ phụ */
+  --cb-font:inherit;
+  --cb-z:70;
+}
+.cb-fab{position:fixed;right:22px;bottom:22px;z-index:var(--cb-z);width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--cb-nhan);color:var(--cb-tren-nhan);display:grid;place-items:center;box-shadow:0 10px 30px #0005;transition:transform .2s}
+.cb-fab:hover{transform:translateY(-2px)}
+.cb-fab:focus-visible{outline:3px solid var(--cb-nhan);outline-offset:3px}
+.cb-fab svg,.chatbox svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.chatbox{box-sizing:border-box;position:fixed;right:22px;bottom:90px;z-index:calc(var(--cb-z) + 1);width:min(370px,calc(100vw - 44px));height:min(540px,calc(100dvh - 120px));
+  display:flex;flex-direction:column;background:var(--cb-nen);color:var(--cb-chu);font-family:var(--cb-font);
+  border:1px solid color-mix(in srgb,var(--cb-nhan) 40%,transparent);border-radius:22px;box-shadow:0 24px 60px #000a;overflow:hidden;animation:cbin .25s ease-out}
+.chatbox[hidden]{display:none}
+@keyframes cbin{from{opacity:0;translate:0 12px}}
+.chatbox header{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--cb-dau);border-bottom:1px solid #ffffff18}
+.chatbox header div{flex:1;min-width:0}
+.chatbox header b{display:block;font-size:1rem}
+.chatbox header small{color:var(--cb-mo);font-size:.78rem}
+.cb-av{width:36px;height:36px;border-radius:50%;background:var(--cb-nhan);color:var(--cb-tren-nhan);display:grid;place-items:center;flex:none}
+.cb-av svg{width:19px;height:19px}
+.cb-x{width:34px;height:34px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;color:var(--cb-chu);background:#ffffff14}
+.cb-x:hover{background:var(--cb-nhan);color:var(--cb-tren-nhan)}
+.cb-x svg{width:17px;height:17px}
+.cb-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.cb-msg{max-width:86%;padding:10px 14px;border-radius:16px;font-size:.92rem;line-height:1.55;overflow-wrap:anywhere}
+.cb-msg.bot{align-self:flex-start;background:#ffffff14;border-bottom-left-radius:4px}
+.cb-msg.me{align-self:flex-end;background:var(--cb-nhan);color:var(--cb-tren-nhan);font-weight:500;border-bottom-right-radius:4px}
+.cb-msg p{margin:0}
+.cb-msg p+p{margin-top:6px}
+.cb-ul{margin:6px 0 2px 1.1em;padding:0;display:grid;gap:4px}
+.cb-note{margin-top:8px !important;color:var(--cb-mo);font-size:.8rem}
+.cb-aitag{font-size:.7rem;opacity:.8}
+.cb-links{list-style:none;display:grid;gap:6px;margin:8px 0 0;padding:0}
+.cb-links li{display:grid;gap:1px;background:#ffffff0d;border:1px solid #ffffff14;border-radius:10px;padding:7px 10px}
+.cb-links a{color:var(--cb-nhan);font-weight:600;font-size:.86rem;line-height:1.4;text-decoration:none}
+.cb-links a:hover{text-decoration:underline;text-underline-offset:3px}
+.cb-links small{color:var(--cb-mo);font-size:.72rem}
+.cb-msg.typing{display:flex;gap:5px;align-items:center;padding:13px 16px}
+.cb-msg.typing i{width:7px;height:7px;border-radius:50%;background:#f0dcb4;animation:cbdot 1s ease-in-out infinite}
+.cb-msg.typing i:nth-child(2){animation-delay:.15s}
+.cb-msg.typing i:nth-child(3){animation-delay:.3s}
+@keyframes cbdot{50%{transform:translateY(-4px);opacity:.5}}
+.cb-sugg{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 10px;max-height:104px;overflow-y:auto;flex:none}
+.cb-sugg button{border:1px solid color-mix(in srgb,var(--cb-nhan) 55%,transparent);color:#f6e7c8;background:transparent;border-radius:99px;padding:6px 12px;font:inherit;font-size:.8rem;text-align:start;cursor:pointer}
+.cb-sugg button:hover{background:var(--cb-nhan);color:var(--cb-tren-nhan)}
+.cb-ask{display:flex;gap:8px;padding:12px 16px;border-top:1px solid #ffffff18;margin:0}
+.cb-ask input{flex:1;min-width:0;background:#ffffff12;color:var(--cb-chu);border:1px solid #ffffff22;border-radius:99px;padding:10px 16px;font:inherit;font-size:.92rem}
+.cb-ask input::placeholder{color:var(--cb-mo)}
+.cb-ask input:focus-visible{outline:2px solid var(--cb-nhan);outline-offset:1px}
+.cb-ask button{width:42px;height:42px;border-radius:50%;border:0;cursor:pointer;background:var(--cb-nhan);color:var(--cb-tren-nhan);display:grid;place-items:center;flex:none}
+.cb-ask button svg{width:19px;height:19px}
+@media(max-width:640px){.chatbox{right:10px;left:10px;width:auto;bottom:10px;height:min(560px,calc(100dvh - 20px))}.cb-fab{right:14px;bottom:14px}}
+@media(prefers-reduced-motion:reduce){.chatbox{animation:none}.cb-msg.typing i{animation:none}}
+/* tiếng Ả Rập (i18n.js đặt <html dir="rtl">): đảo hướng mũi tên gửi */
+[dir="rtl"] .cb-ask button svg{transform:scaleX(-1)}

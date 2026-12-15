@@ -11,6 +11,7 @@
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Lora:ital@0;1&family=Be+Vietnam+Pro:wght@400;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="chatbox.css">
 </head>
 
 <body data-page="c17" data-i="18">
@@ -23,7 +24,7 @@
                     fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M4 6h16M4 12h10M4 18h16" />
                 </svg></button>
-            <div class="ttl"><b>Đến với tư tưởng Hồ Chí Minh</b><small>Trần Bạch Đằng</small></div><span
+            <div class="ttl" translate="no"><b>Đến với tư tưởng Hồ Chí Minh</b><small>Trần Bạch Đằng</small></div><span
                 class="fx"><button id="bm" data-tip="Nhạc nền"><svg viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M9 18V5l12-2v13" />
@@ -154,7 +155,7 @@
                             tôi”</em>.</p>
                     <p>Bác Hồ chưa trở lại miền Nam, càng chưa đến mũi Cà Mau. Nhân dân ta giải phóng đất nước 6 năm sau
                         khi trái tim Bác Hồ ngừng đập.</p>
-                    <div class="gal">
+                    <div class="gal" data-i18n-ltr>
                         <figure><img src="assets/img/c17/thu-vien/1.webp" alt="" data-z>
                             <figcaption>Tượng đài Mũi Cà Mau</figcaption>
                         </figure>
@@ -201,7 +202,7 @@
                     </figure>
                 </div>
 
-                <section class="quiz">
+                <section class="quiz chatbox-bo-qua">
                     <h2>Câu hỏi tương tác</h2>
                     <div class="qz" data-t="s" data-a="[1]">
                         <p><b>Câu 1.</b> Thông điệp chính của câu nói “Cụ Hồ chưa đến Cà Mau. Cụ Hồ đã đến Cà Mau” là
@@ -259,6 +260,8 @@
     <div id="lb" hidden></div>
     <div id="ts" hidden></div>
     <script src="js/app.js"></script>
+    <script src="chatbox.js" defer></script>
+    <script src="i18n-nap.js" defer></script>
 </body>
 
 </html>

@@ -1,0 +1,30 @@
+{
+  "_ghi_chu": "Thông tin chung của web cho chatbox (cong-cu/tao_kien_thuc.py đọc). Sửa xong thì chạy lại: python -I cong-cu/tao_kien_thuc.py --html . hoi_dap: [câu hỏi gợi ý, câu trả lời soạn sẵn] – hiện thành nút gợi ý, câu hỏi phải trùng nguyên văn dòng trong cong-cu/tu-dien/2-sach-a.txt để được dịch sẵn; thuat_ngu: [tên, tên đầy đủ/tiếng Việt, định nghĩa]; chuyen_muc.tu_khoa: viết KHÔNG DẤU, chữ thường.",
+  "gioi_thieu": "Website “Đến với tư tưởng Hồ Chí Minh” là sách điện tử đa phương tiện của cuốn sách cùng tên do tác giả Trần Bạch Đằng (1926–2007) viết, Nhà xuất bản Trẻ phát hành. Sách điện tử gồm Trang trách nhiệm, Lời nói đầu, 31 chương và 1 chương đặc biệt (trò chơi giải ô chữ); các chương có audio tóm tắt, hình ảnh, video và câu hỏi tương tác. Sách điện tử do Nhóm 5 gồm 10 thành viên (nhóm trưởng Nguyễn Đào Thảo Nguyên) biên tập và thực hiện.",
+  "lien_he": "website chưa công bố email hay số điện thoại; bạn có thể gửi góp ý, phản ánh ở mục Liên hệ / Phản ánh cuối trang chủ (index.html#contact).",
+  "lien_he_link": "index.html#contact",
+  "chuyen_muc": [
+    {"ten": "Giới thiệu sách", "href": "index.html#intro", "mo_ta": "Giới thiệu nội dung cuốn sách, tác giả, nhà xuất bản, số chương và thể loại", "tu_khoa": ["gioi thieu", "noi dung sach", "trang chu"]},
+    {"ten": "Mục lục", "href": "index.html#chapters", "mo_ta": "Danh sách 34 mục: Trang trách nhiệm, Lời nói đầu, 31 chương và chương đặc biệt", "tu_khoa": ["muc luc", "danh sach chuong", "cac chuong"]},
+    {"ten": "Tác giả Trần Bạch Đằng", "href": "index.html#author", "mo_ta": "Tiểu sử tác giả Trần Bạch Đằng (1926–2007)", "tu_khoa": ["tac gia", "tran bach dang"]},
+    {"ten": "Nhà xuất bản Trẻ", "href": "index.html#pub", "mo_ta": "Đơn vị xuất bản cuốn sách, thành lập ngày 24/3/1981 tại TP. Hồ Chí Minh", "tu_khoa": ["nha xuat ban", "nxb tre", "xuat ban"]},
+    {"ten": "Chương đặc biệt: Giải ô chữ", "href": "c32.html", "mo_ta": "Trò chơi giải ô chữ về tư tưởng Hồ Chí Minh ở cuối sách", "tu_khoa": ["o chu", "tro choi", "chuong dac biet", "giai o chu"]},
+    {"ten": "Về chúng tôi", "href": "ve-chung-toi.html", "mo_ta": "Thành viên Nhóm 5, công việc phụ trách và sản phẩm của nhóm", "tu_khoa": ["ve chung toi", "nhom 5", "thanh vien", "nhom thuc hien"]},
+    {"ten": "Liên hệ / Phản ánh", "href": "index.html#contact", "mo_ta": "Gửi góp ý, phản ánh về sách điện tử", "tu_khoa": ["lien he", "gop y", "phan anh"]}
+  ],
+  "hoi_dap": [
+    ["Cuốn sách này nói về điều gì?", "Sách tập hợp các bài viết của Trần Bạch Đằng về tư tưởng Hồ Chí Minh: những lời căn dặn trong Di chúc, nỗi bận tâm của Bác khi Đảng Cộng sản trở thành đảng cầm quyền (cảnh báo bệnh địa phương chủ nghĩa, bè phái, quan liêu, hủ hóa…), lấy dân làm gốc, chỉnh đốn Đảng, giáo dục và lớp trẻ miền Nam. Nhà xuất bản Trẻ giới thiệu đây là một hướng tiếp cận thực tiễn về tư tưởng Hồ Chí Minh."],
+    ["Tác giả Trần Bạch Đằng là ai?", "Trần Bạch Đằng (1926–2007), tên khai sinh Trương Gia Triều, là nhà lãnh đạo cách mạng, nhà báo, nhà văn và nhà nghiên cứu, sinh tại Giồng Riềng (nay thuộc tỉnh Kiên Giang). Ông từng là Tổng biên tập báo Nhân dân miền Nam, giữ chức Bí thư Thành ủy Sài Gòn – Gia Định; tác phẩm nổi tiếng nhất là tiểu thuyết “Ván bài lật ngửa” (bút danh Nguyễn Trương Thiên Lý)."],
+    ["Sách có bao nhiêu chương?", "Sách điện tử gồm Trang trách nhiệm, Lời nói đầu, 31 chương và 1 chương đặc biệt là trò chơi giải ô chữ. Danh sách đầy đủ có ở mục Mục lục trên trang chủ, hoặc nút Mục lục trên thanh công cụ khi đang đọc."],
+    ["Ai thực hiện sách điện tử này?", "Sách điện tử do Nhóm 5 gồm 10 thành viên (nhóm trưởng Nguyễn Đào Thảo Nguyên) biên tập và thực hiện; danh sách thành viên và việc từng người phụ trách có ở trang Về chúng tôi. Nội dung gốc là sách của tác giả Trần Bạch Đằng do Nhà xuất bản Trẻ phát hành."],
+    ["Cách đọc kiểu sách lật?", "Khi đang đọc một chương, bấm nút Tùy chỉnh giao diện trên thanh công cụ, ở mục Dàn trang chọn “Sách lật (2 trang)”. Lật trang bằng nút ‹ ›, phím mũi tên, con lăn chuột hoặc vuốt trên điện thoại; tiếng lật giấy bật hoặc tắt ở mục Âm thanh lật trang."],
+    ["Làm sao để tô sáng và ghi chú?", "Bôi đen một đoạn trong chương: một thanh nhỏ hiện ra để chọn màu tô sáng, viết ghi chú hoặc tra nghĩa. Các đoạn đã tô và ghi chú xem lại ở nút Mục lục · Dấu trang · Ghi chú; dữ liệu chỉ lưu trên máy của bạn."]
+  ],
+  "thuat_ngu": [
+    ["Di chúc", "Di chúc của Chủ tịch Hồ Chí Minh", "Văn kiện Chủ tịch Hồ Chí Minh để lại căn dặn các thế hệ sau; sách trích nhiều lời trong Di chúc, nhất là ở chương Thừa kế một chí lớn."],
+    ["Đường Kách mệnh", "tác phẩm năm 1927", "Tác phẩm của Bác viết năm 1927; đoạn mở đầu chương Thừa kế một chí lớn được trích từ tác phẩm này."],
+    ["Ván bài lật ngửa", "tiểu thuyết", "Tiểu thuyết nổi tiếng nhất của Trần Bạch Đằng, viết với bút danh Nguyễn Trương Thiên Lý."],
+    ["NXB Trẻ", "Nhà xuất bản Trẻ", "Đơn vị xuất bản cuốn sách, thành lập ngày 24/3/1981 tại TP. Hồ Chí Minh, tôn chỉ “Nuôi dưỡng tâm hồn, Khơi nguồn tri thức”."],
+    ["Ô chữ", "chương đặc biệt", "Trò chơi giải ô chữ về tư tưởng Hồ Chí Minh ở cuối sách: trả lời các câu hàng ngang để ghép thành từ khóa ở cột dọc."]
+  ]
+}

@@ -1,0 +1,193 @@
+# Chuỗi giao diện riêng của sách điện tử (chọn lọc từ gom_chuoi.py + chuỗi do js/app.js, chatbox sinh ra). Mỗi dòng một chuỗi tiếng Việt.
+# Dòng bắt đầu bằng "## " là tên nhóm. {n} = một số bất kỳ.
+## A. Trang chủ, Về chúng tôi, thanh điều hướng, chân trang
+Giới thiệu
+Mục lục
+Tác giả
+Nhà xuất bản
+Đọc ngay
+Về chúng tôi
+✦ Sách điện tử đa phương tiện
+Số chương
+Thể loại
+31 chương + 1 chương đặc biệt
+Chính luận - nghiên cứu tư tưởng và lịch sử
+Bắt đầu đọc
+Đọc tiếp
+Yêu thích
+Chia sẻ
+Xem sách PDF ↗
+5 trên 5 sao
+5/5 sao · Chính luận
+Bấm để lật bìa
+Bấm vào bìa để lật sang bìa sau
+Khám phá
+Xem thêm ▾
+Thu gọn ▴
+Xem thêm {n} mục ▾
+Truy cập website NXB Trẻ ↗
+Họ tên
+Email
+Số điện thoại
+Nội dung góp ý, phản ánh
+Email chưa đúng định dạng.
+Số điện thoại chưa đúng định dạng.
+Cảm ơn bạn! (Bản thử, chưa kết nối nơi nhận.)
+Hỗ trợ
+Liên hệ / Phản ánh
+Sách điện tử “Đến với tư tưởng Hồ Chí Minh” của tác giả Trần Bạch Đằng.
+Thành viên nhóm 5
+Bấm vào từng thành viên để xem công việc phụ trách.
+Nhóm trưởng
+Thành viên
+Sản phẩm của nhóm
+Báo cáo
+Mở PDF ↗
+Mở Google Drive ↗
+Thư mục Drive tổng hợp
+Bản thảo đã biên tập
+Kịch bản đa phương tiện
+Bảng câu hỏi tương tác
+PHẦN MỞ ĐẦU
+CHƯƠNG {n}
+CHƯƠNG ĐẶC BIỆT
+Phần mở đầu
+Chương {n}
+Chương đặc biệt
+## B. Thanh công cụ trang đọc, bảng Tùy chỉnh, nhạc nền, danh sách, tìm kiếm
+Trang chủ
+Mục lục · Dấu trang · Ghi chú
+Nhạc nền
+Tìm kiếm
+Đánh dấu tiến độ đọc
+Tùy chỉnh giao diện
+Toàn màn hình
+Chủ đề
+Sáng
+Sepia
+Tối
+Cỡ chữ
+Dãn dòng
+Font chữ
+Times New Roman
+Màu chữ
+Dàn trang
+Sách lật (2 trang)
+Thanh trượt (cuộn)
+Âm thanh lật trang
+Tự động cuộn
+Tốc độ
+↺ Đặt lại mặc định
+Trầm lắng
+Âm trầm, êm dịu
+Thanh bình
+Nốt nhẹ, thư thái
+Trang trọng
+Hợp âm dày, uy nghi
+■ Tắt nhạc
+Danh sách
+Dấu trang
+Ghi chú
+＋ Đánh dấu vị trí đang đọc
+Chưa có dấu trang nào.
+Chưa có đoạn tô sáng hay ghi chú nào. Hãy bôi đen một đoạn văn để bắt đầu.
+(đoạn đã đánh dấu)
+Tìm trong chương…
+Không có
+Kết quả trước
+Kết quả sau
+Lên đầu trang
+Xuống cuối trang
+Chương {n} · {n}%
+Chương {n} · Trang {n}/{n}
+Chương đặc biệt · {n}%
+Chương đặc biệt · Trang {n}/{n}
+Trang {n}/{n}
+Chương này sẽ sớm được cập nhật
+Đã bật tự động lật trang
+Đã bật tự động cuộn
+Đã tắt tự động
+Đã lưu ghi chú
+Đã đặt lại giao diện mặc định
+Nhập ghi chú…
+Lưu
+Xóa
+✕ Xóa
+✎ Ghi chú
+Tra nghĩa
+Phát / tạm dừng
+Tua
+Âm lượng
+♫ Nghe tóm tắt chương
+Ảnh trước
+Ảnh sau
+Ảnh {n}
+Bật xoay mô hình 3D
+Chạm để xoay mô hình 3D
+## C. Câu hỏi tương tác, ô chữ, khung đánh giá
+Câu hỏi tương tác
+Xem kết quả
+Làm lại
+Câu {n}.
+(Chọn 1 đáp án)
+(Chọn nhiều đáp án)
+(Chọn Đúng hoặc Sai)
+(Chọn Đúng hoặc Sai cho từng ý)
+(Chọn Đúng hoặc Sai cho từng nhận định)
+(Trả lời ngắn)
+Đúng
+Sai
+Nội dung
+Nhập câu trả lời…
+Câu hỏi của chương sẽ được bổ sung.
+Thứ tự đúng:
+Chuyển lên
+Chuyển xuống
+Hãy bấm một tình huống bên trái trước
+Xác định tính Đúng hoặc Sai của nhận định sau:
+Xác định tính Đúng hoặc Sai của các nhận định sau:
+Dựa vào bài viết, hãy xác định tính Đúng hoặc Sai của các nhận định sau:
+Đọc kỹ các nhận định sau dựa trên văn bản và chọn Đúng hoặc Sai cho từng ý:
+Ô chữ
+Bấm vào một ô để xem câu hỏi của hàng đó.
+Từ khóa — ghép từ cột dọc được tô vàng
+↺ Làm lại
+({n} chữ cái)
+({n} + {n} chữ cái)
+({n} + {n} + {n} chữ cái)
+Hàng {n}, chữ thứ {n}
+Chúc mừng! Bạn đã giải xong ô chữ
+Đã làm lại ô chữ
+Đánh giá cuốn sách
+Bạn thấy cuốn sách này thế nào?
+{n} sao
+Tuyệt quá! Bạn ấn tượng về điều gì?
+Cảm ơn bạn! Điều gì có thể tốt hơn?
+Rất tiếc! Có vấn đề gì không?
+Nội dung hay
+Giao diện đẹp
+Dễ đọc
+Câu hỏi thú vị
+Nhạc nền hay
+Nội dung dài
+Chưa đủ hình ảnh
+Thao tác chưa tiện
+Giao diện bình thường
+Khó đọc
+Giao diện chưa đẹp
+Bị lỗi / chậm
+Nội dung chưa rõ
+Bạn có lời khen hay đề xuất gì không?
+★ {n}/5 · Cảm ơn bạn đã đánh giá!
+## D. Chatbox của sách (cấu hình trong js/app.js + hỏi–đáp soạn sẵn ở cong-cu/du-lieu/thong-tin-web.json)
+Hỏi đáp về nội dung cuốn sách
+Xin chào! Mình là trợ lý AI của sách điện tử “Đến với tư tưởng Hồ Chí Minh”. Bạn có thể hỏi về nội dung các chương, tác giả Trần Bạch Đằng hay cách dùng các công cụ đọc nhé.
+Trả lời bởi AI – có thể chưa chính xác, bạn nên đối chiếu với nội dung sách.
+Chương này nói về điều gì?
+Cuốn sách này nói về điều gì?
+Tác giả Trần Bạch Đằng là ai?
+Sách có bao nhiêu chương?
+Ai thực hiện sách điện tử này?
+Cách đọc kiểu sách lật?
+Làm sao để tô sáng và ghi chú?
+Bạn đang đọc:
