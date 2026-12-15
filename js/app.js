@@ -34,7 +34,7 @@ function home(){
   cb.onclick=()=>{op=!op;cl.classList.toggle('open',!!op);lb();if(!op)$('#chapters').scrollIntoView({behavior:'smooth'})}}
  let fav=ld('fav',0);const fu=()=>$('#fv').classList.toggle('on',!!fav);fu();$('#fv').onclick=()=>{fav=fav?0:1;sv('fav',fav);fu()};
  $('#sh').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Đã sao chép liên kết'));
- $('#send').onclick=()=>{$('#cok').hidden=false};
+ $('#send').onclick=()=>{const em=$('#ce').value.trim(),ph=$('#cp').value.trim().replace(/[\s.\-]/g,''),ok=$('#cok');let err='';if(em&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em))err='Email chưa đúng định dạng.';else if(ph&&!/^(0|\+?84)\d{9}$/.test(ph))err='Số điện thoại chưa đúng định dạng.';ok.textContent=err||'Cảm ơn bạn! (Bản thử, chưa kết nối nơi nhận.)';ok.classList.toggle('er',!!err);ok.hidden=false};
  const hs=$('.hs'),hb=$('#hsm');if(hs&&hb){setTimeout(()=>{if(hs.scrollHeight<=hs.clientHeight+2&&!hs.classList.contains('open'))hb.hidden=true},400);hb.onclick=()=>{hs.classList.toggle('open');hb.textContent=hs.classList.contains('open')?'Thu gọn ▴':'Xem thêm ▾'}}
  $$('img[data-base]').forEach(im=>loadImg(im.dataset.base,u=>{im.src=u},()=>im.remove()));
  [['bia1','#cf'],['bia4','#cb']].forEach(([f,s])=>loadImg('assets/img/trang-chu/'+f,u=>{$(s).style.background='url("'+u+'") center/cover no-repeat';$(s).classList.add('img')}));
@@ -125,6 +125,10 @@ if(/[?&]rate\b/.test(location.search))setTimeout(()=>{sv('rated',0);rvShow()},80
  document.addEventListener('keydown',e=>{if(e.key=='Escape')hide()});
  addEventListener('resize',()=>{if(cur)show(cur,pinned)});
 })();
+
+/* --- khung 3D (.e3w): chạm để bật xoay, chạm ra ngoài để lại cuộn được trang --- */
+document.addEventListener('pointerdown',e=>{const o=e.target.closest&&e.target.closest('.e3o');$$('.e3w.on').forEach(w=>{if(!w.contains(e.target))w.classList.remove('on')});if(o)o.parentNode.classList.add('on')});
+document.addEventListener('pointerout',e=>{if(e.pointerType!='mouse')return;const w=e.target.closest&&e.target.closest('.e3w.on');if(w&&!(e.relatedTarget&&w.contains(e.relatedTarget)))w.classList.remove('on')});
 
 /* --- giao diện --- */
 function ap(){const r=document.documentElement;r.dataset.theme=C.th;r.style.setProperty('--fs',C.fs+'px');r.style.setProperty('--lh',C.lh);r.style.setProperty('--ff',C.ff);r.style.setProperty('--tc',C.tc||'var(--tx)');C.tc?r.style.setProperty('--tcc',C.tc):r.style.removeProperty('--tcc');r.classList.toggle('cols',!!C.cols);
