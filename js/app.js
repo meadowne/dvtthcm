@@ -20,7 +20,7 @@ function toast(m){const e=$('#ts');if(!e)return;e.textContent=m;e.hidden=false;c
 addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&'cxsup'.includes(e.key.toLowerCase())&&!(e.target.closest&&e.target.closest('input,textarea')))e.preventDefault()});
 
 /* tải ảnh theo tên không đuôi: thử lần lượt jpg, jpeg, png, webp */
-function loadImg(bases,cb,fail){const c=[];[].concat(bases).forEach(b=>['png','jpg','jpeg','webp'].forEach(e=>c.push(b+'.'+e)));let i=0;const m=new Image();m.onload=()=>cb(m.src);m.onerror=()=>{if(++i<c.length)m.src=c[i];else{console.warn('Không tìm thấy ảnh. Đã thử:',c.join(', '));fail&&fail()}};m.src=c[0]}
+function loadImg(bases,cb,fail){const c=[];[].concat(bases).forEach(b=>['png','jpg','jpeg','webp','PNG','JPG','JPEG'].forEach(e=>c.push(b+'.'+e)));let i=0;const m=new Image();m.onload=()=>cb(m.src);m.onerror=()=>{if(++i<c.length)m.src=c[i];else{console.warn('Không tìm thấy ảnh. Đã thử:',c.join(', '));fail&&fail()}};m.src=c[0]}
 /* ================= TRANG CHỦ ================= */
 function home(){
  $$('#hn a,.more,.ft a[data-p]').forEach(a=>a.onclick=()=>$('#'+a.dataset.p).scrollIntoView({behavior:'smooth'}));
@@ -45,7 +45,9 @@ function home(){
 /* ================= TRANG "VỀ CHÚNG TÔI" ================= */
 function about(){const go=()=>{const ps=ld('pos',null);if(ps&&ps.pid){sv('jump',{pid:ps.pid,p:ps.p});location.href=fn(ix(ps.pid))}else location.href=fn(START)};
  $('#go2').onclick=go;const f=$('#fgo');if(f)f.onclick=go;
- $$('img[data-base]').forEach(im=>loadImg(im.dataset.base,u=>{im.src=u},()=>im.remove()))}
+ $$('img[data-base]').forEach(im=>loadImg(im.dataset.base,u=>{im.src=u},()=>im.remove()));
+ /* thẻ thành viên: bấm (hoặc Enter/Space) để xem công việc phụ trách */
+ $$('.mem').forEach(m=>{const t=()=>m.setAttribute('aria-expanded',m.classList.toggle('open'));m.onclick=t;m.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();t()}}})}
 /* ================= TRANG ĐỌC ================= */
 function reader(){
 const PID=document.body.dataset.page,cur=+document.body.dataset.i,bk=$('#book');

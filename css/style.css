@@ -551,3 +551,25 @@ b.bk{color:#8f1a2a;font-weight:800}
 .card .cr2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px;width:100%;box-sizing:border-box}
 @media(max-width:600px){.card .cr2{grid-template-columns:1fr}}
 #cok{margin-left:10px;font-weight:600}#cok.er{color:#d64545}
+/* ===== thành viên nhóm: bấm để xem công việc ===== */
+.team{align-items:start}
+.hint2{margin:-6px 0 16px;font-size:.88em;opacity:.65}
+.mem{cursor:pointer;position:relative;outline:0}
+.mem:focus-visible{box-shadow:0 0 0 3px #8f1a2a55,0 8px 28px #3c14141a}
+.mem .ph0 img{object-position:center 20%}
+.mem>span{font-weight:600}
+.mem.tl>span{color:var(--rd);opacity:1}
+.mem::after{content:'▾';display:block;margin-top:6px;color:var(--gd);font-size:.9em;transition:transform .25s}
+.mem.open::after{transform:rotate(180deg)}
+.mem .tk{display:none;list-style:none;margin:10px 0 0;padding:10px 6px 0 6px;border-top:1px dashed var(--ln);text-align:left;font-size:.8em;line-height:1.5}
+.mem.open .tk{display:block}
+.mem .tk li{position:relative;padding:3px 0 3px 14px}
+.mem .tk li::before{content:'•';position:absolute;left:2px;color:var(--gd)}
+
+/* tên 2 dòng cố định chiều cao: các thẻ đều nhau, chức vụ thẳng hàng */
+.mem>b{display:flex;align-items:center;justify-content:center;min-height:2.9em;line-height:1.45;text-wrap:balance}
+
+/* sản phẩm của nhóm: 6 mục, máy tính 3 cột */
+.prods{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.prods{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.prods{grid-template-columns:1fr}}
