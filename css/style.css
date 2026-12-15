@@ -496,22 +496,26 @@ b.bk{color:#8f1a2a;font-weight:800}
 [data-theme=dark] b.bk{color:#e0707e}
 
 /* ===== bản đồ hotspot ===== */
-#txt p.hsn{margin:1.6em 0 .6em;text-align:center;text-indent:0;font-style:italic;color:#b8913a}
-.hp{position:absolute;z-index:2;width:30px;height:30px;padding:0;transform:translate(-50%,-50%);border-radius:50%;border:2.5px solid #fff;background:linear-gradient(135deg,#8f1a2a,#b3402f);color:#fff;font:800 .85rem/1 'Be Vietnam Pro',sans-serif;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px #0005;cursor:pointer;transition:transform .15s}
-.hp::after{content:'';position:absolute;inset:-6px;border-radius:50%;border:2px solid #c9a24a;pointer-events:none;animation:hpp 2s ease-out infinite}
+#txt p.mpn{margin:1.6em 0 .6em;text-align:center;text-indent:0;font-style:italic;color:#b8913a}
+.mpp{position:absolute;z-index:2;width:30px;height:30px;padding:0;transform:translate(-50%,-50%);border-radius:50%;border:2.5px solid #fff;background:linear-gradient(135deg,#8f1a2a,#b3402f);color:#fff;font:800 .85rem/1 'Be Vietnam Pro',sans-serif;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px #0005;cursor:pointer;transition:transform .15s}
+.mpp::after{content:'';position:absolute;inset:-6px;border-radius:50%;border:2px solid #c9a24a;pointer-events:none;animation:hpp 2s ease-out infinite}
 @keyframes hpp{0%{transform:scale(.7);opacity:.9}100%{transform:scale(1.5);opacity:0}}
-.hp:hover,.hp.on{transform:translate(-50%,-50%) scale(1.15);background:linear-gradient(135deg,#c9a24a,#e6bf55);color:#5a1020}
-.hp.on::after{animation:none;opacity:0}
-@media(prefers-reduced-motion:reduce){.hp::after{animation:none;opacity:.6}}
-.hst{position:absolute;z-index:5;box-sizing:border-box;padding:12px 14px;line-height:1.5;text-align:left;background:var(--ui);color:var(--tx);border:1px solid #c9a24a;border-radius:14px;box-shadow:0 12px 30px #0004;font:400 .88rem/1.5 'Be Vietnam Pro',sans-serif;pointer-events:none}
-.hst[hidden]{display:none}
-.hst b{display:block;color:#8f1a2a;font-size:.98rem}[data-theme=dark] .hst b{color:#e0707e}
-.hst small{display:block;margin-bottom:6px;color:#b8913a;font-weight:600}
-#txt .hst p{margin:0;text-indent:0;text-align:left}
+.mpp:hover,.mpp.on{transform:translate(-50%,-50%) scale(1.15);background:linear-gradient(135deg,#c9a24a,#e6bf55);color:#5a1020}
+.mpp.on::after{animation:none;opacity:0}
+@media(prefers-reduced-motion:reduce){.mpp::after{animation:none;opacity:.6}}
+.mpt{position:absolute;z-index:5;box-sizing:border-box;padding:12px 14px;line-height:1.5;text-align:left;background:var(--ui);color:var(--tx);border:1px solid #c9a24a;border-radius:14px;box-shadow:0 12px 30px #0004;font:400 .88rem/1.5 'Be Vietnam Pro',sans-serif;pointer-events:none}
+.mpt[hidden]{display:none}
+.mpt b{display:block;color:#8f1a2a;font-size:.98rem}[data-theme=dark] .mpt b{color:#e0707e}
+.mpt small{display:block;margin-bottom:6px;color:#b8913a;font-weight:600}
+#txt .mpt p{margin:0;text-indent:0;text-align:left}
 
 /* bản đồ: ảnh phủ kín khung chứa để điểm chạm luôn đúng vị trí; căn giữa; không viền */
-#txt figure.hs{margin:.6em 0 1.6em;display:flex;flex-direction:column;align-items:center;break-inside:avoid}
-#txt figure.hs .hsw{position:relative;width:min(100%,560px);margin:0 auto;line-height:0;border:0}
-#txt figure.hs .hsw img,#txt figure.hs .hsw img.land,#txt figure.hs .hsw img.port,.cols #txt figure.hs .hsw img,.cols #txt figure.hs .hsw img.land,.cols #txt figure.hs .hsw img.port{display:block;width:100%;max-width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:fill;margin:0;border:0;outline:0;border-radius:0;background:none;cursor:default;user-select:none;-webkit-user-drag:none}
-.cols #txt figure.hs .hsw{width:auto;height:min(60vh,520px);aspect-ratio:2600/2857}
-.cols #txt figure.hs .hsw img{height:100%}
+#txt figure.mpf{margin:.6em 0 1.6em;display:flex;flex-direction:column;align-items:center;break-inside:avoid}
+#txt figure.mpf .mpw{position:relative;width:min(100%,560px);margin:0 auto;line-height:0;border:0}
+#txt figure.mpf .mpw img,#txt figure.mpf .mpw img.land,#txt figure.mpf .mpw img.port,.cols #txt figure.mpf .mpw img,.cols #txt figure.mpf .mpw img.land,.cols #txt figure.mpf .mpw img.port{display:block;width:100%;max-width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:fill;margin:0;border:0;outline:0;border-radius:0;background:none;cursor:default;user-select:none;-webkit-user-drag:none}
+.cols #txt figure.mpf .mpw{width:auto;height:min(60vh,520px);aspect-ratio:2600/2857}
+.cols #txt figure.mpf .mpw img{height:100%}
+
+/* chú thích ảnh/video: thu hẹp hai lề, căn giữa, ngắt dòng cân đối */
+#txt figcaption{max-width:min(80%,520px);margin-left:auto;margin-right:auto;padding:0 6px;text-wrap:balance}
+@media(max-width:600px){#txt figcaption{max-width:88%}}
